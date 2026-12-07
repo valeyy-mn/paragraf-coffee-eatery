@@ -1,0 +1,11 @@
+@extends('layouts.cashier')
+@section('title','Laporan Penjualan')
+@section('page-title','Laporan Penjualan')
+@section('content')
+<div class="container-fluid py-3"><h4 class="fw-bold">Laporan Penjualan</h4><p class="text-muted small">Ringkasan transaksi yang sudah dibayar dan rekap metode pembayaran.</p>
+<form class="row g-2 mb-3"><div class="col-md-3"><label class="form-label small">Dari</label><input type="date" name="from" class="form-control" value="{{ $from }}"></div><div class="col-md-3"><label class="form-label small">Sampai</label><input type="date" name="to" class="form-control" value="{{ $to }}"></div><div class="col-md-3 align-self-end"><button class="btn btn-dark">Tampilkan</button></div></form>
+<div class="row g-3 mb-3"><div class="col-md-4"><div class="content-card"><small class="text-muted">Total Penjualan</small><h3 class="fw-bold mt-2">Rp{{ number_format($totalSales,0,',','.') }}</h3></div></div><div class="col-md-4"><div class="content-card"><small class="text-muted">Jumlah Pembayaran Lunas</small><h3 class="fw-bold mt-2">{{ $payments->count() }}</h3></div></div></div>
+<div class="content-card mb-3"><h6 class="fw-bold">Penjualan berdasarkan Metode Pembayaran</h6><div class="table-responsive"><table class="table"><thead><tr><th>Metode</th><th>Jumlah Transaksi</th><th>Total</th></tr></thead><tbody>@forelse($paymentSummary as $method=>$summary)<tr><td>{{ $method }}</td><td>{{ $summary['count'] }}</td><td>Rp{{ number_format($summary['total'],0,',','.') }}</td></tr>@empty<tr><td colspan="3" class="text-muted text-center">Belum ada pembayaran lunas pada periode ini.</td></tr>@endforelse</tbody></table></div></div>
+<div class="content-card table-responsive"><h6 class="fw-bold">Daftar Pesanan pada Periode</h6><table class="table"><thead><tr><th>Kode</th><th>Pelanggan</th><th>Metode</th><th>Total</th><th>Status</th><th>Tanggal</th></tr></thead><tbody>@forelse($orders as $order)<tr><td>{{ $order->order_code }}</td><td>{{ $order->customer_name }}</td><td>{{ $order->payments->last()?->paymentMethod?->name ?? '-' }}</td><td>Rp{{ number_format($order->total,0,',','.') }}</td><td>{{ $order->order_status }}</td><td>{{ $order->created_at->format('d/m/Y H:i') }}</td></tr>@empty<tr><td colspan="6" class="text-center text-muted">Tidak ada data.</td></tr>@endforelse</tbody></table>{{ $orders->links() }}</div>
+</div>
+@endsection
