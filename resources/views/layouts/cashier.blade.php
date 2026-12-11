@@ -34,11 +34,21 @@
             left: 0;
             width: 245px;
             height: 100vh;
+            overflow-y: auto;
+            overflow-x: hidden;
+            overscroll-behavior: contain;
+            scrollbar-width: thin;
+            scrollbar-color: var(--stone) transparent;
+            -webkit-overflow-scrolling: touch;
             background: #fff;
             border-right: 1px solid var(--light);
             padding: 25px 18px;
             z-index: 1000;
         }
+
+        .sidebar::-webkit-scrollbar { width: 6px; }
+        .sidebar::-webkit-scrollbar-thumb { background: var(--stone); border-radius: 10px; }
+        .sidebar::-webkit-scrollbar-track { background: transparent; }
 
         .brand {
             font-size: 20px;
@@ -170,6 +180,8 @@
                 position: relative;
                 width: 100%;
                 height: auto;
+                max-height: none;
+                overflow: visible;
             }
 
             .main-content {

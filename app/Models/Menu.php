@@ -20,6 +20,7 @@ class Menu extends Model
         'price',
         'image',
         'is_available',
+        'option_config',
     ];
 
     protected function casts(): array
@@ -28,6 +29,7 @@ class Menu extends Model
             'price' => 'decimal:2',
             'is_available' => 'boolean',
             'is_bestseller' => 'boolean',
+            'option_config' => 'array',
         ];
     }
 

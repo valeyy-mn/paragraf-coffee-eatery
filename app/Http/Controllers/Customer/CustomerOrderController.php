@@ -13,6 +13,7 @@ use App\Models\OrderStatusHistory;
 use App\Models\Payment;
 use App\Models\PaymentMethod;
 use App\Services\MidtransService;
+use App\Services\MenuOptionService;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
@@ -92,8 +93,8 @@ class CustomerOrderController extends Controller
         $table = $this->getActiveTable($token);
 
         $categories = Category::where('is_active', true)
-            ->orderBy('name')
-            ->get();
+            ->when(in_array($request->input('type'), ['food', 'drink'], true), fn($q) => $q->where('category_type', $request->input('type')))
+            ->orderBy('name')->get();
 
         $categoryFilter = $request->input('category');
 
@@ -106,13 +107,13 @@ class CustomerOrderController extends Controller
                 $query->where('name', 'like', '%' . trim($request->search) . '%');
             })
             ->when(in_array($request->input('type'), ['food', 'drink'], true), function ($query) use ($request) {
-                $query->where('menu_type', $request->input('type'));
+                $query->whereHas('category', fn($category) => $category->where('category_type', $request->input('type')));
             })
             ->when($categoryFilter === 'bestseller_food', function ($query) {
-                $query->where('menu_type', 'food')->where('is_bestseller', true);
+                $query->whereHas('category', fn($c) => $c->where('category_type', 'food'))->where('is_bestseller', true);
             })
             ->when($categoryFilter === 'bestseller_drink', function ($query) {
-                $query->where('menu_type', 'drink')->where('is_bestseller', true);
+                $query->whereHas('category', fn($c) => $c->where('category_type', 'drink'))->where('is_bestseller', true);
             })
             ->when($categoryFilter && !in_array($categoryFilter, ['bestseller_food', 'bestseller_drink'], true), function ($query) use ($categoryFilter) {
                 if (ctype_digit((string) $categoryFilter)) {
@@ -169,7 +170,9 @@ class CustomerOrderController extends Controller
             'payments.paymentMethod',
         ])->where('tracking_token', $trackingToken)->firstOrFail();
 
-        return view('customer.tracking.show', compact('order'));
+        $table = $order->table ?? $order->cafeTable ?? null;
+
+        return view('customer.tracking.show', compact('order', 'table'));
     }
 
     /**
@@ -187,11 +190,8 @@ class CustomerOrderController extends Controller
 
         $cartCount = collect($cart)->sum('quantity');
 
-        return view('customer.menu.detail', compact(
-            'table',
-            'menu',
-            'cartCount'
-        ));
+        $optionGroups = app(MenuOptionService::class)->groups($menu);
+        return view('customer.menu.detail', compact('table', 'menu', 'cartCount', 'optionGroups'));
     }
 
     /**
@@ -242,143 +242,57 @@ class CustomerOrderController extends Controller
     public function addToCart(Request $request, string $token)
     {
         $this->getActiveTable($token);
-
         $validated = $request->validate([
             'menu_id' => ['required', 'integer'],
             'quantity' => ['required', 'integer', 'min:1', 'max:99'],
-            'cup_size' => ['required', 'in:Medium,Large'],
-            'milk_type' => ['required', 'in:Normal Milk,Oat Milk'],
-            'extra_espresso' => ['nullable', 'boolean'],
             'notes' => ['nullable', 'string', 'max:500'],
+            'options' => ['nullable', 'array'],
         ]);
-
         $menu = $this->getAvailableMenu((int) $validated['menu_id']);
-
-        $extraEspresso = $request->boolean('extra_espresso');
-
-        $unitPrice = $this->calculateVariantPrice(
-            $validated['cup_size'],
-            $validated['milk_type'],
-            $extraEspresso
-        );
-
+        $resolved = app(MenuOptionService::class)->resolve($menu, $validated['options'] ?? []);
         $key = $this->cartKey($token);
         $cart = session()->get($key, []);
-
         $menuId = (string) $menu->id;
-
-        $variant = [
-            'cup_size' => $validated['cup_size'],
-            'milk_type' => $validated['milk_type'],
-            'extra_espresso' => $extraEspresso,
-        ];
-
-        // Untuk sementara satu menu hanya memiliki satu konfigurasi varian
-        // dalam satu keranjang.
+        $signature = json_encode($resolved['selected']);
         if (isset($cart[$menuId])) {
-            $existingVariant = [
-                'cup_size' => $cart[$menuId]['cup_size'] ?? null,
-                'milk_type' => $cart[$menuId]['milk_type'] ?? null,
-                'extra_espresso' => (bool) ($cart[$menuId]['extra_espresso'] ?? false),
-            ];
-
-            if ($existingVariant !== $variant) {
-                return back()
-                    ->withErrors([
-                        'menu_id' => 'Menu ini sudah ada dengan pilihan varian berbeda. Silakan ubah atau hapus item di keranjang terlebih dahulu.',
-                    ])
-                    ->withInput();
+            if (($cart[$menuId]['options_signature'] ?? '') !== $signature) {
+                return back()->withErrors(['menu_id' => 'Menu ini sudah ada dengan pilihan berbeda. Hapus item lama terlebih dahulu.'])->withInput();
             }
-
-            $newQuantity = $cart[$menuId]['quantity']
-                + (int) $validated['quantity'];
-
-            if ($newQuantity > 99) {
-                return back()->withErrors([
-                    'quantity' => 'Jumlah maksimum menu adalah 99.',
-                ])->withInput();
-            }
-
+            $newQuantity = $cart[$menuId]['quantity'] + (int) $validated['quantity'];
+            if ($newQuantity > 99) return back()->withErrors(['quantity' => 'Jumlah maksimum menu adalah 99.'])->withInput();
             $cart[$menuId]['quantity'] = $newQuantity;
-            $cart[$menuId]['notes'] = $validated['notes'] ?? $cart[$menuId]['notes'];
-
+            $cart[$menuId]['notes'] = $validated['notes'] ?? ($cart[$menuId]['notes'] ?? '');
         } else {
             $cart[$menuId] = [
-                'menu_id' => $menu->id,
-                'name' => $menu->name,
-                'image' => $menu->image,
-                'price' => $unitPrice,
-                'quantity' => (int) $validated['quantity'],
-                'notes' => $validated['notes'] ?? '',
-                'cup_size' => $variant['cup_size'],
-                'milk_type' => $variant['milk_type'],
-                'extra_espresso' => $variant['extra_espresso'],
+                'menu_id' => $menu->id, 'name' => $menu->name, 'image' => $menu->image,
+                'price' => $resolved['price'], 'quantity' => (int) $validated['quantity'],
+                'notes' => $validated['notes'] ?? '', 'selected_options' => $resolved['selected'],
+                'options_signature' => $signature,
             ];
         }
-
-        // Sinkronisasi harga dari hasil perhitungan server.
-        $cart[$menuId]['price'] = $unitPrice;
-
+        $cart[$menuId]['price'] = $resolved['price'];
         session()->put($key, $cart);
-
-        return redirect()
-            ->route('customer.order.cart', ['token' => $token])
-            ->with('success', $menu->name . ' berhasil ditambahkan ke keranjang.');
+        return redirect()->route('customer.order.cart', ['token' => $token])->with('success', $menu->name . ' berhasil ditambahkan ke keranjang.');
     }
-
 
     /**
      * Memperbarui jumlah dan catatan menu.
      */
 
-    public function updateCart(
-        Request $request,
-        string $token,
-        int $menu
-    ) {
+    public function updateCart(Request $request, string $token, int $menu)
+    {
         $this->getActiveTable($token);
-
-        $validated = $request->validate([
-            'quantity' => ['required', 'integer', 'min:1', 'max:99'],
-            'notes' => ['nullable', 'string', 'max:500'],
-        ]);
-
-        $key = $this->cartKey($token);
-        $cart = session()->get($key, []);
-
-        $menuId = (string) $menu;
-
-        if (!isset($cart[$menuId])) {
-            abort(404);
-        }
-
+        $validated = $request->validate(['quantity' => ['required','integer','min:1','max:99'], 'notes' => ['nullable','string','max:500']]);
+        $key = $this->cartKey($token); $cart = session()->get($key, []); $menuId = (string)$menu;
+        if (!isset($cart[$menuId])) abort(404);
         $availableMenu = $this->getAvailableMenu($menu);
-
-        $cupSize = $cart[$menuId]['cup_size'] ?? null;
-        $milkType = $cart[$menuId]['milk_type'] ?? null;
-        $extraEspresso = (bool) ($cart[$menuId]['extra_espresso'] ?? false);
-
-        if (!$cupSize || !$milkType) {
-            abort(422, 'Varian menu tidak ditemukan.');
-        }
-
-        $unitPrice = $this->calculateVariantPrice(
-            $cupSize,
-            $milkType,
-            $extraEspresso
-        );
-
         $cart[$menuId]['name'] = $availableMenu->name;
         $cart[$menuId]['image'] = $availableMenu->image;
-        $cart[$menuId]['price'] = $unitPrice;
-        $cart[$menuId]['quantity'] = (int) $validated['quantity'];
+        $cart[$menuId]['quantity'] = (int)$validated['quantity'];
         $cart[$menuId]['notes'] = $validated['notes'] ?? '';
-
         session()->put($key, $cart);
-
         return back()->with('success', 'Keranjang berhasil diperbarui.');
     }
-
 
     /**
      * Menghapus menu dari keranjang.
@@ -431,6 +345,21 @@ class CustomerOrderController extends Controller
         ]);
     }
 
+private function resolveCartItem(Menu $menu, array $item): array
+{
+    $submitted = [];
+    foreach (($item['selected_options'] ?? []) as $option) {
+        $groupId = $option['group_id'] ?? null;
+        if (!$groupId) continue;
+        $submitted[$groupId] ??= [];
+        $submitted[$groupId][] = $option['label'];
+    }
+    foreach (app(MenuOptionService::class)->groups($menu) as $group) {
+        if (!$group['multiple'] && isset($submitted[$group['id']])) $submitted[$group['id']] = $submitted[$group['id']][0];
+    }
+    return app(MenuOptionService::class)->resolve($menu, $submitted);
+}
+
 public function checkout(string $token)
 {
     $table = $this->getActiveTable($token);
@@ -450,19 +379,8 @@ public function checkout(string $token)
     foreach ($cart as $menuId => $item) {
         $menu = $this->getAvailableMenu((int) $menuId);
 
-        $cupSize = $item['cup_size'] ?? null;
-        $milkType = $item['milk_type'] ?? null;
-        $extraEspresso = (bool) ($item['extra_espresso'] ?? false);
-
-        if (!$cupSize || !$milkType) {
-            abort(422, 'Varian menu tidak lengkap. Silakan pilih ulang menu.');
-        }
-
-        $unitPrice = $this->calculateVariantPrice(
-            $cupSize,
-            $milkType,
-            $extraEspresso
-        );
+        $resolved = $this->resolveCartItem($menu, $item);
+        $unitPrice = $resolved['price'];
 
         $quantity = (int) $item['quantity'];
         $lineSubtotal = $unitPrice * $quantity;
@@ -478,26 +396,13 @@ public function checkout(string $token)
             'menu' => $menu,
             'quantity' => $quantity,
             'price' => $unitPrice,
-            'cup_size' => $cupSize,
-            'milk_type' => $milkType,
-            'extra_espresso' => $extraEspresso,
+            'selected_options' => $resolved['selected'],
             'notes' => $item['notes'] ?? '',
             'subtotal' => $lineSubtotal,
         ];
     }
 
     session()->put($key, $cart);
-
-    // Checkout pelanggan hanya menggunakan QRIS Midtrans.
-    // CASH dan EDC tetap tersedia untuk transaksi manual kasir.
-    $paymentMethods = PaymentMethod::where('is_active', true)
-        ->where('code', 'QRIS')
-        ->orderBy('id')
-        ->get();
-
-    if ($paymentMethods->isEmpty()) {
-        abort(500, 'Metode pembayaran QRIS belum aktif. Hubungi kasir.');
-    }
 
     $checkoutToken = session()->get('checkout_token_' . $token);
 
@@ -511,18 +416,17 @@ public function checkout(string $token)
         'table',
         'items',
         'subtotal',
-        'paymentMethods',
         'checkoutToken'
     ));
 }
 
 
 /**
- * Menyimpan transaksi pelanggan.
+ * Validasi data checkout dan simpan sementara sebelum pelanggan memilih pembayaran.
  */
-public function placeOrder(Request $request, string $token)
+public function prepareCheckout(Request $request, string $token)
 {
-    $table = $this->getActiveTable($token);
+    $this->getActiveTable($token);
 
     $validated = $request->validate([
         'checkout_token' => ['required', 'string', 'size:64'],
@@ -531,12 +435,79 @@ public function placeOrder(Request $request, string $token)
             'nullable',
             'string',
             'max:25',
-            'regex:/^[0-9+\-\s()]+$/',
+            'regex:/^[0-9+\\-\\s()]+$/',
         ],
         'order_type' => ['required', 'in:dine_in,takeaway'],
         'notes' => ['nullable', 'string', 'max:1000'],
     ]);
 
+    $expectedToken = session()->get('checkout_token_' . $token);
+    if (!$expectedToken || !hash_equals($expectedToken, $validated['checkout_token'])) {
+        return back()->withInput()->withErrors([
+            'checkout' => 'Sesi checkout tidak valid atau sudah kedaluwarsa. Silakan ulangi checkout.',
+        ]);
+    }
+
+    $cart = session()->get($this->cartKey($token), []);
+    if (empty($cart)) {
+        return redirect()->route('customer.order.table', ['token' => $token])
+            ->with('error', 'Keranjang kosong. Silakan pilih menu kembali.');
+    }
+
+    session()->put('customer_checkout_data_' . $token, $validated);
+
+    return redirect()->route('customer.order.payment-method', ['token' => $token]);
+}
+
+/**
+ * Menampilkan pilihan metode pembayaran setelah data checkout divalidasi.
+ */
+public function paymentMethod(string $token)
+{
+    $table = $this->getActiveTable($token);
+    $checkoutData = session()->get('customer_checkout_data_' . $token);
+    $checkoutToken = session()->get('checkout_token_' . $token);
+    $cart = session()->get($this->cartKey($token), []);
+
+    if (!$checkoutData || !$checkoutToken || empty($cart)) {
+        return redirect()->route('customer.order.checkout', ['token' => $token])
+            ->with('error', 'Silakan lengkapi data checkout terlebih dahulu.');
+    }
+
+    $paymentMethods = PaymentMethod::where('is_active', true)
+        ->whereIn('code', ['QRIS', 'CASH'])
+        ->orderByRaw("CASE WHEN code = 'QRIS' THEN 1 WHEN code = 'CASH' THEN 2 ELSE 3 END")
+        ->get();
+
+    if ($paymentMethods->isEmpty()) {
+        return redirect()->route('customer.order.checkout', ['token' => $token])
+            ->with('error', 'Belum ada metode pembayaran yang aktif. Silakan hubungi kasir.');
+    }
+
+    return view('customer.checkout.payment-method', compact('table', 'paymentMethods'));
+}
+
+/**
+ * Membuat pesanan setelah pelanggan memilih metode pembayaran.
+ */
+public function placeOrder(Request $request, string $token)
+{
+    $table = $this->getActiveTable($token);
+
+    $selected = $request->validate([
+        'payment_method_id' => ['required', 'integer', 'exists:payment_methods,id'],
+    ]);
+
+    $checkoutData = session()->get('customer_checkout_data_' . $token);
+    $checkoutToken = session()->get('checkout_token_' . $token);
+
+    if (!$checkoutData || !$checkoutToken ||
+        !hash_equals($checkoutToken, (string) ($checkoutData['checkout_token'] ?? ''))) {
+        return redirect()->route('customer.order.checkout', ['token' => $token])
+            ->with('error', 'Sesi checkout tidak ditemukan. Silakan ulangi checkout.');
+    }
+
+    $validated = array_merge($checkoutData, $selected);
     $key = $this->cartKey($token);
     $cart = session()->get($key, []);
 
@@ -546,10 +517,10 @@ public function placeOrder(Request $request, string $token)
             ->with('error', 'Keranjang kosong. Silakan pilih menu kembali.');
     }
 
-    // Hanya QRIS aktif yang boleh digunakan pada checkout pelanggan.
+    // Pelanggan hanya dapat memilih metode pembayaran online yang aktif.
     $paymentMethod = PaymentMethod::where('is_active', true)
-        ->where('code', 'QRIS')
-        ->firstOrFail();
+        ->whereIn('code', ['QRIS', 'CASH'])
+        ->findOrFail($validated['payment_method_id']);
 
     // Proteksi checkout berulang. Jika Snap Token belum terbentuk,
     // percobaan ulang akan menggunakan pesanan yang sama.
@@ -559,23 +530,42 @@ public function placeOrder(Request $request, string $token)
     )->first();
 
     if ($existingOrder) {
-        try {
-            $this->ensureSnapToken($existingOrder);
-        } catch (\Throwable $exception) {
-            report($exception);
+        $existingPayment = $existingOrder->payments()
+            ->with('paymentMethod')
+            ->latest()
+            ->first();
 
-            return back()->withInput()->withErrors([
-                'payment' => 'Pesanan sudah tercatat, tetapi pembayaran Midtrans belum berhasil disiapkan. Silakan klik tombol Buat Pesanan & Lanjut Pembayaran sekali lagi.',
+        if (!$existingPayment || $existingPayment->payment_method_id != $paymentMethod->id) {
+            return back()->withErrors([
+                'payment' => 'Pesanan dengan sesi checkout ini sudah dibuat menggunakan metode pembayaran lain.',
             ]);
+        }
+
+        if ($paymentMethod->code === 'QRIS') {
+            try {
+                $this->ensureSnapToken($existingOrder);
+            } catch (\Throwable $exception) {
+                report($exception);
+                return back()->withErrors([
+                    'payment' => 'Pesanan sudah tercatat, tetapi pembayaran Midtrans belum berhasil disiapkan. Silakan coba kembali.',
+                ]);
+            }
         }
 
         session()->forget($key);
         session()->forget('checkout_token_' . $token);
+        session()->forget('customer_checkout_data_' . $token);
 
-        return redirect()->route('customer.order.payment', [
-            'token' => $token,
+        if ($paymentMethod->code === 'QRIS') {
+            return redirect()->route('customer.order.payment', [
+                'token' => $token,
+                'trackingToken' => $existingOrder->tracking_token,
+            ])->with('success', 'Pesanan ditemukan. Silakan lanjutkan pembayaran QRIS.');
+        }
+
+        return redirect()->route('customer.tracking.show', [
             'trackingToken' => $existingOrder->tracking_token,
-        ])->with('success', 'Pesanan ditemukan. Silakan lanjutkan pembayaran QRIS.');
+        ])->with('success', 'Pesanan ditemukan. Silakan lakukan pembayaran tunai di kasir.');
     }
 
     try {
@@ -604,19 +594,8 @@ public function placeOrder(Request $request, string $token)
                     throw new \RuntimeException('Jumlah menu tidak valid.');
                 }
 
-                $cupSize = $item['cup_size'] ?? null;
-                $milkType = $item['milk_type'] ?? null;
-                $extraEspresso = (bool) ($item['extra_espresso'] ?? false);
-
-                if (!$cupSize || !$milkType) {
-                    throw new \RuntimeException('Varian menu tidak lengkap.');
-                }
-
-                $price = $this->calculateVariantPrice(
-                    $cupSize,
-                    $milkType,
-                    $extraEspresso
-                );
+                $resolved = $this->resolveCartItem($menu, $item);
+                $price = $resolved['price'];
 
                 $lineSubtotal = $price * $quantity;
                 $subtotal += $lineSubtotal;
@@ -626,9 +605,7 @@ public function placeOrder(Request $request, string $token)
                     'quantity' => $quantity,
                     'price' => $price,
                     'subtotal' => $lineSubtotal,
-                    'cup_size' => $cupSize,
-                    'milk_type' => $milkType,
-                    'extra_espresso' => $extraEspresso,
+                    'selected_options' => $resolved['selected'],
                     'notes' => $item['notes'] ?? null,
                 ];
             }
@@ -664,9 +641,10 @@ public function placeOrder(Request $request, string $token)
                     'order_id' => $order->id,
                     'menu_id' => $item['menu']->id,
                     'menu_name' => $item['menu']->name,
-                    'cup_size' => $item['cup_size'],
-                    'milk_type' => $item['milk_type'],
-                    'extra_espresso' => $item['extra_espresso'],
+                    'cup_size' => null,
+                    'milk_type' => null,
+                    'extra_espresso' => false,
+                    'selected_options' => $item['selected_options'],
                     'quantity' => $item['quantity'],
                     'price' => $item['price'],
                     'subtotal' => $item['subtotal'],
@@ -686,31 +664,41 @@ public function placeOrder(Request $request, string $token)
                 'order_id' => $order->id,
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
-                'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran QRIS Midtrans.',
+                'notes' => $paymentMethod->code === 'QRIS'
+                    ? 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran QRIS melalui Midtrans.'
+                    : 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran tunai yang akan dikonfirmasi kasir.',
             ]);
 
             return $order;
         });
 
-        // Buat Snap Token setelah data pesanan tersimpan.
-        // Jika Midtrans gagal, keranjang tetap ada dan token checkout tidak dihapus.
-        $this->ensureSnapToken($order);
+        // Snap Token hanya diperlukan untuk pembayaran QRIS.
+        if ($paymentMethod->code === 'QRIS') {
+            $this->ensureSnapToken($order);
+        }
     } catch (\Throwable $exception) {
         report($exception);
 
         return back()->withInput()->withErrors([
-            'payment' => 'Pesanan belum dapat disiapkan untuk pembayaran Midtrans. Periksa koneksi dan konfigurasi Sandbox, lalu coba kembali. Jika pesanan sudah tercatat, pengiriman ulang akan menggunakan pesanan yang sama.',
+            'payment' => 'Pesanan belum berhasil diproses. Silakan coba kembali. Jika pesanan sudah tercatat, pengiriman ulang akan menggunakan pesanan yang sama.',
         ]);
     }
 
     // Keranjang hanya dibersihkan setelah Snap Token berhasil disimpan.
     session()->forget($key);
     session()->forget('checkout_token_' . $token);
+    session()->forget('customer_checkout_data_' . $token);
 
-    return redirect()->route('customer.order.payment', [
-        'token' => $token,
+    if ($paymentMethod->code === 'QRIS') {
+        return redirect()->route('customer.order.payment', [
+            'token' => $token,
+            'trackingToken' => $order->tracking_token,
+        ])->with('success', 'Pesanan berhasil dibuat. Silakan lanjutkan pembayaran QRIS melalui Midtrans.');
+    }
+
+    return redirect()->route('customer.tracking.show', [
         'trackingToken' => $order->tracking_token,
-    ])->with('success', 'Pesanan berhasil dibuat. Silakan lanjutkan pembayaran QRIS melalui Midtrans.');
+    ])->with('success', 'Pesanan berhasil dibuat. Silakan lakukan pembayaran tunai di kasir.');
 }
 
 /**

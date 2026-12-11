@@ -11,9 +11,8 @@
                 <h6 class="fw-bold">Detail Menu</h6>
                 @foreach($order->orderDetails as $detail)
                     <div class="d-flex justify-content-between border-bottom py-3 gap-3">
-                        <div><strong>{{ $detail->menu_name }}</strong><small class="d-block text-muted">{{ $detail->quantity }} × Rp{{ number_format($detail->price,0,',','.') }}</small>
-                        @if($detail->cup_size || $detail->milk_type)<small class="d-block text-muted">{{ $detail->cup_size }} {{ $detail->milk_type }}</small>@endif
-                        @if($detail->extra_espresso)<small class="d-block text-muted">+ Extra Espresso</small>@endif
+                        <div><strong>{{ $detail->menu_name }}
+                        @if(!empty($detail->selected_options))<small class="d-block text-muted">{{ collect($detail->selected_options)->pluck('label')->implode(' • ') }}</small>@endif</strong><small class="d-block text-muted">{{ $detail->quantity }} × Rp{{ number_format($detail->price,0,',','.') }}</small>
                         @if($detail->notes)<small class="d-block text-muted">Catatan: {{ $detail->notes }}</small>@endif</div>
                         <strong>Rp{{ number_format($detail->subtotal,0,',','.') }}</strong>
                     </div>

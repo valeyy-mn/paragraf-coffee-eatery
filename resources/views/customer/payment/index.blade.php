@@ -106,8 +106,8 @@
                     Pembayaran telah dikonfirmasi dan pesanan diterima untuk diproses.
                 @elseif($isPaid)
                     Pembayaran telah dikonfirmasi. Pesanan menunggu diteruskan ke dapur.
-                @elseif($payment?->paymentMethod?->code === 'QRIS' && $payment?->proof_path)
-                    Bukti pembayaran telah diterima dan sedang menunggu verifikasi kasir.
+                @elseif($payment?->paymentMethod?->code === 'QRIS')
+                    Pembayaran QRIS sedang diproses melalui Midtrans. Status akan diperbarui otomatis setelah pembayaran berhasil.
                 @else
                     Pesanan tercatat. Selesaikan pembayaran agar pesanan dapat diproses.
                 @endif
@@ -198,6 +198,20 @@
         </div>
     </section>
 
+    {{-- Instruksi pembayaran tunai di kasir --}}
+    @if($payment?->paymentMethod?->code === 'CASH' && $payment->payment_status === 'PENDING')
+        <section class="customer-card midtrans-pay-card mb-3">
+            <h6 class="card-heading mb-2"><i class="bi bi-cash-coin me-2"></i>Pembayaran Tunai</h6>
+            <div class="payment-result payment-waiting">
+                Silakan lakukan pembayaran langsung kepada kasir. Pesanan baru diteruskan ke dapur setelah kasir mengonfirmasi pembayaran.
+            </div>
+            <div class="mt-3 small text-muted">
+                Batas pembayaran: 5 menit sejak metode pembayaran dipilih.
+                Jika melewati batas waktu, pesanan akan dibatalkan otomatis.
+            </div>
+        </section>
+    @endif
+
     {{-- Pembayaran Midtrans --}}
     @if($payment?->paymentMethod?->code === 'QRIS' && $payment->payment_status === 'PENDING')
         <section class="customer-card midtrans-pay-card mb-3">
@@ -270,12 +284,6 @@
                     <i class="bi bi-hourglass-split me-2"></i>
                     Menunggu pembayaran QRIS melalui Midtrans.
                     Pesanan akan diteruskan otomatis setelah pembayaran dikonfirmasi.
-                </div>
-
-            @elseif($payment->paymentMethod?->code === 'QRIS' && $payment->payment_status === 'PENDING' && $payment->proof_path)
-                <div class="payment-result payment-waiting">
-                    <i class="bi bi-hourglass-split me-2"></i>
-                    Bukti pembayaran QRIS sudah terkirim dan menunggu verifikasi kasir.
                 </div>
 
             @elseif($payment->paymentMethod?->code === 'QRIS' && $payment->payment_status === 'PAID')
@@ -791,13 +799,15 @@
 
 @media print {
     @page {
-        margin: 10mm;
+        size: 80mm auto;
+        margin: 2mm;
     }
 
     html, body {
-        background: #fff !important;
+        width: 76mm !important;
         margin: 0 !important;
         padding: 0 !important;
+        background: #fff !important;
     }
 
     body * {
@@ -810,18 +820,32 @@
     }
 
     .receipt-card {
-        position: absolute !important;
-        left: 0 !important;
-        top: 0 !important;
-        width: 100% !important;
-        max-width: 100% !important;
+        position: static !important;
+        width: 76mm !important;
+        max-width: 76mm !important;
         margin: 0 !important;
-        padding: 18px !important;
-        border: 1px solid #ddd !important;
+        padding: 2mm !important;
+        border: 0 !important;
         border-radius: 0 !important;
         box-shadow: none !important;
         background: #fff !important;
-        break-inside: avoid !important;
+        font-family: Arial, sans-serif !important;
+        color: #000 !important;
+        break-inside: auto !important;
+        page-break-inside: auto !important;
+    }
+
+    .receipt-shop strong { font-size: 12px !important; }
+    .receipt-shop small,
+    .receipt-meta > div,
+    .receipt-total,
+    .receipt-product { font-size: 9px !important; }
+    .receipt-product small { font-size: 8px !important; }
+    .receipt-grand { font-size: 11px !important; }
+    .receipt-thanks { font-size: 8px !important; }
+
+    .receipt-dash {
+        margin: 7px 0 !important;
     }
 }
 </style>

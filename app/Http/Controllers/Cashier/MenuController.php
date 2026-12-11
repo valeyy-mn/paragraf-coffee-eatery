@@ -5,6 +5,7 @@ namespace App\Http\Controllers\Cashier;
 use App\Http\Controllers\Controller;
 use App\Models\Menu;
 use App\Models\Category;
+use App\Services\MenuOptionService;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Storage;
 
@@ -125,9 +126,12 @@ class MenuController extends Controller
             ->orderBy('name')
             ->get();
 
+        $optionGroups = app(MenuOptionService::class)->groups($menu);
+
         return view('cashier.menus.edit', compact(
             'menu',
-            'categories'
+            'categories',
+            'optionGroups'
         ));
     }
 
@@ -189,6 +193,20 @@ class MenuController extends Controller
 
         $validated['is_available'] = $request->boolean('is_available');
         $validated['is_bestseller'] = $request->boolean('is_bestseller');
+
+        // Simpan status aktif/nonaktif setiap opsi tambahan per produk.
+        $availableOptionKeys = [];
+        foreach (app(MenuOptionService::class)->groups($menu) as $group) {
+            if ($group['required']) continue; // Pilihan wajib tidak boleh dimatikan seluruhnya.
+            foreach ($group['options'] as $option) {
+                $availableOptionKeys[] = $group['id'].'|'.$option['label'];
+            }
+        }
+        $activeOptions = $request->input('active_options', []);
+        $activeOptions = is_array($activeOptions) ? array_intersect($availableOptionKeys, $activeOptions) : [];
+        $validated['option_config'] = [
+            'disabled_options' => array_values(array_diff($availableOptionKeys, $activeOptions)),
+        ];
 
         $menu->update($validated);
 

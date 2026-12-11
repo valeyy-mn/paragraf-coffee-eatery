@@ -22,13 +22,8 @@
         <h6 class="fw-bold">Daftar Menu</h6>
         @foreach($order->orderDetails as $detail)
             <div class="py-3 border-bottom">
-                <strong>{{ $detail->quantity }} × {{ $detail->menu_name }}</strong>
-                @if($detail->cup_size || $detail->milk_type)
-                    <div class="small text-muted">{{ $detail->cup_size }} {{ $detail->milk_type }}</div>
-                @endif
-                @if($detail->extra_espresso)
-                    <div class="small text-muted">+ Extra Espresso</div>
-                @endif
+                <strong>{{ $detail->quantity }} × {{ $detail->menu_name }}
+                    @if(!empty($detail->selected_options))<div class="small text-muted">{{ collect($detail->selected_options)->pluck('label')->implode(' • ') }}</div>@endif</strong>
                 @if($detail->notes)
                     <div class="small text-danger">Catatan: {{ $detail->notes }}</div>
                 @endif

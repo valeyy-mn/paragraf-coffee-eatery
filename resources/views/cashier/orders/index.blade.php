@@ -37,7 +37,7 @@
             @endforelse
             </tbody>
         </table>
-        {{ $orders->links() }}
+        {{ $orders->links('pagination::bootstrap-5') }}
     </div>
 </div>
 @endsection

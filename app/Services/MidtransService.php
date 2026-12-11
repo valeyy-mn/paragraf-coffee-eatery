@@ -32,7 +32,7 @@ class MidtransService
     }
 
     /**
-     * Membuat transaksi pembayaran Midtrans.
+     * Membuat transaksi pembayaran Midtrans dengan masa berlaku 5 menit.
      */
     public function createSnapToken(Order $order): string
     {
@@ -51,6 +51,12 @@ class MidtransService
 
             'enabled_payments' => [
                 'other_qris',
+            ],
+
+            'expiry' => [
+                'start_time' => now()->format('Y-m-d H:i:s O'),
+                'unit' => 'minute',
+                'duration' => 5,
             ],
         ];
 

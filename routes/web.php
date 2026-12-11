@@ -124,8 +124,19 @@ Route::prefix('order/table/{token}')
         // Simpan pesanan
         Route::post('/checkout', [
             CustomerOrderController::class,
-            'placeOrder'
+            'prepareCheckout'
         ])->name('checkout.store');
+
+        // Pilihan metode pembayaran setelah checkout
+        Route::get('/payment-method', [
+            CustomerOrderController::class,
+            'paymentMethod'
+        ])->name('payment-method');
+
+        Route::post('/payment-method', [
+            CustomerOrderController::class,
+            'placeOrder'
+        ])->name('payment-method.store');
 
         // Halaman pembayaran
         Route::get('/payment/{trackingToken}', [

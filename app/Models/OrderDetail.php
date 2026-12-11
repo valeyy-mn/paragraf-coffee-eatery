@@ -14,6 +14,7 @@ class OrderDetail extends Model
         'cup_size',
         'milk_type',
         'extra_espresso',
+        'selected_options',
         'quantity',
         'price',
         'subtotal',
@@ -24,6 +25,7 @@ class OrderDetail extends Model
     {
         return [
             'extra_espresso' => 'boolean',
+            'selected_options' => 'array',
             'quantity' => 'integer',
             'price' => 'decimal:2',
             'subtotal' => 'decimal:2',

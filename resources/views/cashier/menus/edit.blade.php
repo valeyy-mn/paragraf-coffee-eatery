@@ -172,6 +172,32 @@
 
         </div>
 
+        @if(!empty($optionGroups))
+            <hr class="my-4">
+            <div class="mb-4">
+                <h5 class="fw-bold mb-1">Pengaturan Extra & Pilihan Menu</h5>
+                <p class="text-muted small mb-3">Hilangkan centang untuk menonaktifkan pilihan pada menu ini. Opsi yang dinonaktifkan tidak akan muncul ke pelanggan.</p>
+                @foreach($optionGroups as $group)
+                    @if(!$group['required'])
+                    <div class="border rounded-3 p-3 mb-3">
+                        <div class="fw-semibold mb-2">{{ $group['label'] }}</div>
+                        <div class="row g-2">
+                            @foreach($group['options'] as $option)
+                                <div class="col-md-6">
+                                    <label class="form-check form-switch">
+                                        <input class="form-check-input" type="checkbox" name="active_options[]" value="{{ $group['id'].'|'.$option['label'] }}" @checked(!($option['disabled'] ?? false))>
+                                        <span class="form-check-label">{{ $option['label'] }} @if($option['price'] > 0)<small class="text-muted">(+Rp{{ number_format($option['price'],0,',','.') }})</small>@endif</span>
+                                    </label>
+                                </div>
+                            @endforeach
+                        </div>
+                    </div>
+                    @endif
+                @endforeach
+                <small class="text-muted">Centang = aktif. Tidak dicentang = nonaktif.</small>
+            </div>
+        @endif
+
         <hr class="my-4">
 
         <div class="d-flex gap-2">
