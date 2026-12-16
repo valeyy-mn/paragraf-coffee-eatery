@@ -87,7 +87,8 @@ class OrderController extends Controller
             'order_status' => ['required', Rule::in(['PROCESSING', 'COMPLETED'])],
         ]);
 
-        DB::transaction(function () use ($validated, $order) {
+        $userId = $request->user()->getAuthIdentifier();
+        DB::transaction(function () use ($validated, $order, $userId) {
             $lockedOrder = Order::lockForUpdate()->findOrFail($order->id);
             $next = $validated['order_status'];
 
@@ -103,7 +104,7 @@ class OrderController extends Controller
 
             OrderStatusHistory::create([
                 'order_id' => $lockedOrder->id,
-                'user_id' => auth()->id(),
+                'user_id' => $userId,
                 'status' => $next,
                 'notes' => $next === 'PROCESSING'
                     ? 'Pesanan mulai dibuat oleh dapur/barista.'
@@ -111,8 +112,9 @@ class OrderController extends Controller
             ]);
         });
 
+        // Tetap di halaman detail agar dapur dapat melanjutkan tracking status pesanan.
         return redirect()
-            ->route('kitchen.orders.index')
+            ->route('kitchen.orders.show', $order)
             ->with('success', 'Status pesanan berhasil diperbarui.');
     }
 }

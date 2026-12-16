@@ -311,8 +311,8 @@
 
             <h1 class="hero-title mb-3">
                 Good food,<br>
-                good coffee,<br>
-                good moments.
+                Good coffee,<br>
+                Good moments.
             </h1>
 
             <p class="hero-description mb-4">
