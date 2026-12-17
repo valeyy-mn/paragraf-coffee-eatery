@@ -4,12 +4,7 @@ namespace Database\Seeders;
 
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
-use Illuminate\Support\Facades\Schema;
 
-/**
- * Di-generate dari dump database lokal `paragraf` (tabel `order_status_histories`, 89 baris).
- * ID asli dipertahankan supaya relasi foreign key tetap konsisten.
- */
 class OrderStatusHistorySeeder extends Seeder
 {
     public function run(): void
@@ -21,7 +16,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran.',
-                'created_at' => '2026-11-24 20:50:28',
+                'created_at' => '2026-11-24 20:50:28'
             ],
             [
                 'id' => 2,
@@ -29,7 +24,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran.',
-                'created_at' => '2026-11-24 21:07:41',
+                'created_at' => '2026-11-24 21:07:41'
             ],
             [
                 'id' => 3,
@@ -37,7 +32,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran.',
-                'created_at' => '2026-11-24 21:36:06',
+                'created_at' => '2026-11-24 21:36:06'
             ],
             [
                 'id' => 4,
@@ -45,7 +40,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran.',
-                'created_at' => '2026-11-25 01:02:56',
+                'created_at' => '2026-11-25 01:02:56'
             ],
             [
                 'id' => 5,
@@ -53,7 +48,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran.',
-                'created_at' => '2026-11-25 22:56:26',
+                'created_at' => '2026-11-25 22:56:26'
             ],
             [
                 'id' => 6,
@@ -61,7 +56,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran.',
-                'created_at' => '2026-11-26 00:43:33',
+                'created_at' => '2026-11-26 00:43:33'
             ],
             [
                 'id' => 7,
@@ -69,7 +64,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran.',
-                'created_at' => '2026-11-26 00:55:47',
+                'created_at' => '2026-11-26 00:55:47'
             ],
             [
                 'id' => 8,
@@ -77,7 +72,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran.',
-                'created_at' => '2026-11-26 06:23:36',
+                'created_at' => '2026-11-26 06:23:36'
             ],
             [
                 'id' => 9,
@@ -85,7 +80,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 1,
                 'status' => 'QUEUED',
                 'notes' => 'Pembayaran tunai diterima kasir. Pesanan diteruskan ke dapur.',
-                'created_at' => '2026-11-26 10:46:22',
+                'created_at' => '2026-11-26 10:46:22'
             ],
             [
                 'id' => 10,
@@ -93,7 +88,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 1,
                 'status' => 'QUEUED',
                 'notes' => 'Pembayaran QRIS diverifikasi oleh kasir. Pesanan diteruskan ke dapur.',
-                'created_at' => '2026-11-26 10:46:56',
+                'created_at' => '2026-11-26 10:46:56'
             ],
             [
                 'id' => 11,
@@ -101,7 +96,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 1,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Kasir menolak bukti QRIS: salah',
-                'created_at' => '2026-11-26 10:47:18',
+                'created_at' => '2026-11-26 10:47:18'
             ],
             [
                 'id' => 12,
@@ -109,7 +104,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'PROCESSING',
                 'notes' => 'Pesanan mulai dibuat oleh dapur/barista.',
-                'created_at' => '2026-11-26 10:48:26',
+                'created_at' => '2026-11-26 10:48:26'
             ],
             [
                 'id' => 13,
@@ -117,7 +112,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'COMPLETED',
                 'notes' => 'Pesanan selesai dibuat oleh dapur/barista.',
-                'created_at' => '2026-11-26 10:49:24',
+                'created_at' => '2026-11-26 10:49:24'
             ],
             [
                 'id' => 14,
@@ -125,7 +120,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'PROCESSING',
                 'notes' => 'Pesanan mulai dibuat oleh dapur/barista.',
-                'created_at' => '2026-11-26 10:49:35',
+                'created_at' => '2026-11-26 10:49:35'
             ],
             [
                 'id' => 15,
@@ -133,7 +128,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'COMPLETED',
                 'notes' => 'Pesanan selesai dibuat oleh dapur/barista.',
-                'created_at' => '2026-11-26 10:49:37',
+                'created_at' => '2026-11-26 10:49:37'
             ],
             [
                 'id' => 16,
@@ -141,7 +136,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 1,
                 'status' => 'QUEUED',
                 'notes' => 'Pembayaran tunai diterima kasir. Pesanan diteruskan ke dapur.',
-                'created_at' => '2026-11-26 11:06:57',
+                'created_at' => '2026-11-26 11:06:57'
             ],
             [
                 'id' => 17,
@@ -149,7 +144,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'PROCESSING',
                 'notes' => 'Pesanan mulai dibuat oleh dapur/barista.',
-                'created_at' => '2026-11-26 11:09:17',
+                'created_at' => '2026-11-26 11:09:17'
             ],
             [
                 'id' => 18,
@@ -157,7 +152,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran.',
-                'created_at' => '2026-12-01 10:48:56',
+                'created_at' => '2026-12-01 10:48:56'
             ],
             [
                 'id' => 19,
@@ -165,7 +160,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 1,
                 'status' => 'QUEUED',
                 'notes' => 'Pembayaran tunai diterima kasir. Pesanan diteruskan ke dapur.',
-                'created_at' => '2026-12-01 10:49:21',
+                'created_at' => '2026-12-01 10:49:21'
             ],
             [
                 'id' => 20,
@@ -173,7 +168,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'PROCESSING',
                 'notes' => 'Pesanan mulai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-01 10:50:07',
+                'created_at' => '2026-12-01 10:50:07'
             ],
             [
                 'id' => 21,
@@ -181,7 +176,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'COMPLETED',
                 'notes' => 'Pesanan selesai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-01 10:50:33',
+                'created_at' => '2026-12-01 10:50:33'
             ],
             [
                 'id' => 22,
@@ -189,7 +184,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'COMPLETED',
                 'notes' => 'Pesanan selesai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-01 10:50:40',
+                'created_at' => '2026-12-01 10:50:40'
             ],
             [
                 'id' => 23,
@@ -197,7 +192,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran.',
-                'created_at' => '2026-12-01 10:53:44',
+                'created_at' => '2026-12-01 10:53:44'
             ],
             [
                 'id' => 24,
@@ -205,7 +200,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 1,
                 'status' => 'QUEUED',
                 'notes' => 'Pembayaran QRIS diverifikasi oleh kasir. Pesanan diteruskan ke dapur.',
-                'created_at' => '2026-12-01 10:54:06',
+                'created_at' => '2026-12-01 10:54:06'
             ],
             [
                 'id' => 25,
@@ -213,7 +208,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'PROCESSING',
                 'notes' => 'Pesanan mulai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-01 10:54:28',
+                'created_at' => '2026-12-01 10:54:28'
             ],
             [
                 'id' => 26,
@@ -221,7 +216,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'COMPLETED',
                 'notes' => 'Pesanan selesai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-01 10:54:42',
+                'created_at' => '2026-12-01 10:54:42'
             ],
             [
                 'id' => 27,
@@ -229,7 +224,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 1,
                 'status' => 'QUEUED',
                 'notes' => 'Pembayaran tunai diterima kasir. Pesanan diteruskan ke dapur.',
-                'created_at' => '2026-12-01 11:13:47',
+                'created_at' => '2026-12-01 11:13:47'
             ],
             [
                 'id' => 28,
@@ -237,7 +232,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'PROCESSING',
                 'notes' => 'Pesanan mulai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-01 11:44:20',
+                'created_at' => '2026-12-01 11:44:20'
             ],
             [
                 'id' => 29,
@@ -245,7 +240,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'COMPLETED',
                 'notes' => 'Pesanan selesai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-01 11:44:25',
+                'created_at' => '2026-12-01 11:44:25'
             ],
             [
                 'id' => 30,
@@ -253,7 +248,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran.',
-                'created_at' => '2026-12-01 11:46:04',
+                'created_at' => '2026-12-01 11:46:04'
             ],
             [
                 'id' => 31,
@@ -261,7 +256,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 1,
                 'status' => 'QUEUED',
                 'notes' => 'Pembayaran tunai diterima kasir. Pesanan diteruskan ke dapur.',
-                'created_at' => '2026-12-01 11:46:22',
+                'created_at' => '2026-12-01 11:46:22'
             ],
             [
                 'id' => 32,
@@ -269,7 +264,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 1,
                 'status' => 'QUEUED',
                 'notes' => 'Pembayaran QRIS diverifikasi oleh kasir. Pesanan diteruskan ke dapur.',
-                'created_at' => '2026-12-01 11:46:37',
+                'created_at' => '2026-12-01 11:46:37'
             ],
             [
                 'id' => 33,
@@ -277,7 +272,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 1,
                 'status' => 'QUEUED',
                 'notes' => 'Pembayaran QRIS diverifikasi oleh kasir. Pesanan diteruskan ke dapur.',
-                'created_at' => '2026-12-01 11:47:17',
+                'created_at' => '2026-12-01 11:47:17'
             ],
             [
                 'id' => 34,
@@ -285,7 +280,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'PROCESSING',
                 'notes' => 'Pesanan mulai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-01 11:47:33',
+                'created_at' => '2026-12-01 11:47:33'
             ],
             [
                 'id' => 35,
@@ -293,7 +288,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'COMPLETED',
                 'notes' => 'Pesanan selesai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-01 11:47:54',
+                'created_at' => '2026-12-01 11:47:54'
             ],
             [
                 'id' => 36,
@@ -301,7 +296,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran.',
-                'created_at' => '2026-12-01 22:55:03',
+                'created_at' => '2026-12-01 22:55:03'
             ],
             [
                 'id' => 37,
@@ -309,7 +304,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 1,
                 'status' => 'QUEUED',
                 'notes' => 'Pembayaran tunai diterima kasir. Pesanan diteruskan ke dapur.',
-                'created_at' => '2026-12-01 22:55:19',
+                'created_at' => '2026-12-01 22:55:19'
             ],
             [
                 'id' => 38,
@@ -317,7 +312,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'PROCESSING',
                 'notes' => 'Pesanan mulai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-01 23:24:03',
+                'created_at' => '2026-12-01 23:24:03'
             ],
             [
                 'id' => 39,
@@ -325,7 +320,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'COMPLETED',
                 'notes' => 'Pesanan selesai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-01 23:24:10',
+                'created_at' => '2026-12-01 23:24:10'
             ],
             [
                 'id' => 40,
@@ -333,7 +328,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'PROCESSING',
                 'notes' => 'Pesanan mulai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-01 23:31:54',
+                'created_at' => '2026-12-01 23:31:54'
             ],
             [
                 'id' => 41,
@@ -341,7 +336,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'COMPLETED',
                 'notes' => 'Pesanan selesai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-01 23:32:00',
+                'created_at' => '2026-12-01 23:32:00'
             ],
             [
                 'id' => 42,
@@ -349,7 +344,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran.',
-                'created_at' => '2026-12-02 00:32:25',
+                'created_at' => '2026-12-02 00:32:25'
             ],
             [
                 'id' => 43,
@@ -357,7 +352,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 4,
                 'status' => 'QUEUED',
                 'notes' => 'Pembayaran QRIS diverifikasi oleh kasir. Pesanan diteruskan ke dapur.',
-                'created_at' => '2026-12-02 00:32:38',
+                'created_at' => '2026-12-02 00:32:38'
             ],
             [
                 'id' => 44,
@@ -365,7 +360,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'PROCESSING',
                 'notes' => 'Pesanan mulai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-02 00:32:57',
+                'created_at' => '2026-12-02 00:32:57'
             ],
             [
                 'id' => 45,
@@ -373,7 +368,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'COMPLETED',
                 'notes' => 'Pesanan selesai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-02 00:33:26',
+                'created_at' => '2026-12-02 00:33:26'
             ],
             [
                 'id' => 46,
@@ -381,7 +376,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran QRIS Midtrans.',
-                'created_at' => '2026-12-06 08:35:00',
+                'created_at' => '2026-12-06 08:35:00'
             ],
             [
                 'id' => 47,
@@ -389,7 +384,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran QRIS Midtrans.',
-                'created_at' => '2026-12-06 10:05:06',
+                'created_at' => '2026-12-06 10:05:06'
             ],
             [
                 'id' => 48,
@@ -397,7 +392,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'QUEUED',
                 'notes' => 'Pembayaran QRIS berhasil dikonfirmasi otomatis oleh Midtrans.',
-                'created_at' => '2026-12-06 10:05:54',
+                'created_at' => '2026-12-06 10:05:54'
             ],
             [
                 'id' => 49,
@@ -405,7 +400,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'PROCESSING',
                 'notes' => 'Pesanan mulai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-06 10:07:07',
+                'created_at' => '2026-12-06 10:07:07'
             ],
             [
                 'id' => 50,
@@ -413,7 +408,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'COMPLETED',
                 'notes' => 'Pesanan selesai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-06 10:07:11',
+                'created_at' => '2026-12-06 10:07:11'
             ],
             [
                 'id' => 51,
@@ -421,7 +416,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran QRIS Midtrans.',
-                'created_at' => '2026-12-06 18:45:55',
+                'created_at' => '2026-12-06 18:45:55'
             ],
             [
                 'id' => 52,
@@ -429,7 +424,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'QUEUED',
                 'notes' => 'Pembayaran QRIS berhasil dikonfirmasi otomatis oleh Midtrans.',
-                'created_at' => '2026-12-06 18:49:09',
+                'created_at' => '2026-12-06 18:49:09'
             ],
             [
                 'id' => 53,
@@ -437,7 +432,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran QRIS Midtrans.',
-                'created_at' => '2026-12-10 11:25:35',
+                'created_at' => '2026-12-10 11:25:35'
             ],
             [
                 'id' => 54,
@@ -445,7 +440,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'CANCELLED',
                 'notes' => 'Pesanan dibatalkan otomatis karena pembayaran tidak diselesaikan dalam 5 menit.',
-                'created_at' => '2026-12-10 12:13:00',
+                'created_at' => '2026-12-10 12:13:00'
             ],
             [
                 'id' => 55,
@@ -453,7 +448,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'CANCELLED',
                 'notes' => 'Pesanan dibatalkan otomatis karena pembayaran tidak diselesaikan dalam 5 menit.',
-                'created_at' => '2026-12-10 12:13:00',
+                'created_at' => '2026-12-10 12:13:00'
             ],
             [
                 'id' => 56,
@@ -461,7 +456,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'CANCELLED',
                 'notes' => 'Pesanan dibatalkan otomatis karena pembayaran tidak diselesaikan dalam 5 menit.',
-                'created_at' => '2026-12-10 12:13:00',
+                'created_at' => '2026-12-10 12:13:00'
             ],
             [
                 'id' => 57,
@@ -469,7 +464,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'CANCELLED',
                 'notes' => 'Pesanan dibatalkan otomatis karena pembayaran tidak diselesaikan dalam 5 menit.',
-                'created_at' => '2026-12-10 12:13:00',
+                'created_at' => '2026-12-10 12:13:00'
             ],
             [
                 'id' => 58,
@@ -477,7 +472,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'PROCESSING',
                 'notes' => 'Pesanan mulai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-10 17:20:27',
+                'created_at' => '2026-12-10 17:20:27'
             ],
             [
                 'id' => 59,
@@ -485,7 +480,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'COMPLETED',
                 'notes' => 'Pesanan selesai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-10 17:20:31',
+                'created_at' => '2026-12-10 17:20:31'
             ],
             [
                 'id' => 60,
@@ -493,7 +488,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'PROCESSING',
                 'notes' => 'Pesanan mulai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-10 17:20:35',
+                'created_at' => '2026-12-10 17:20:35'
             ],
             [
                 'id' => 61,
@@ -501,7 +496,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'COMPLETED',
                 'notes' => 'Pesanan selesai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-10 17:20:39',
+                'created_at' => '2026-12-10 17:20:39'
             ],
             [
                 'id' => 62,
@@ -509,7 +504,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran QRIS Midtrans.',
-                'created_at' => '2026-12-10 17:43:16',
+                'created_at' => '2026-12-10 17:43:16'
             ],
             [
                 'id' => 63,
@@ -517,7 +512,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'CANCELLED',
                 'notes' => 'Pesanan dibatalkan otomatis karena pembayaran tidak diselesaikan dalam 5 menit.',
-                'created_at' => '2026-12-10 17:59:02',
+                'created_at' => '2026-12-10 17:59:02'
             ],
             [
                 'id' => 64,
@@ -525,7 +520,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran QRIS Midtrans.',
-                'created_at' => '2026-12-10 21:14:20',
+                'created_at' => '2026-12-10 21:14:20'
             ],
             [
                 'id' => 65,
@@ -533,7 +528,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'CANCELLED',
                 'notes' => 'Pesanan dibatalkan otomatis karena pembayaran tidak diselesaikan dalam 5 menit.',
-                'created_at' => '2026-12-10 21:20:00',
+                'created_at' => '2026-12-10 21:20:00'
             ],
             [
                 'id' => 66,
@@ -541,7 +536,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran QRIS melalui Midtrans.',
-                'created_at' => '2026-12-10 21:29:16',
+                'created_at' => '2026-12-10 21:29:16'
             ],
             [
                 'id' => 67,
@@ -549,7 +544,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'CANCELLED',
                 'notes' => 'Pesanan dibatalkan otomatis karena pembayaran tidak diselesaikan dalam 5 menit.',
-                'created_at' => '2026-12-10 21:35:00',
+                'created_at' => '2026-12-10 21:35:00'
             ],
             [
                 'id' => 68,
@@ -557,7 +552,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran QRIS melalui Midtrans.',
-                'created_at' => '2026-12-10 21:50:34',
+                'created_at' => '2026-12-10 21:50:34'
             ],
             [
                 'id' => 69,
@@ -565,7 +560,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'QUEUED',
                 'notes' => 'Pembayaran QRIS berhasil dikonfirmasi otomatis oleh Midtrans.',
-                'created_at' => '2026-12-10 21:50:47',
+                'created_at' => '2026-12-10 21:50:47'
             ],
             [
                 'id' => 70,
@@ -573,7 +568,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'PROCESSING',
                 'notes' => 'Pesanan mulai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-10 21:52:10',
+                'created_at' => '2026-12-10 21:52:10'
             ],
             [
                 'id' => 71,
@@ -581,7 +576,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'COMPLETED',
                 'notes' => 'Pesanan selesai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-10 21:52:14',
+                'created_at' => '2026-12-10 21:52:14'
             ],
             [
                 'id' => 72,
@@ -589,7 +584,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran QRIS melalui Midtrans.',
-                'created_at' => '2026-12-11 00:46:20',
+                'created_at' => '2026-12-11 00:46:20'
             ],
             [
                 'id' => 73,
@@ -597,7 +592,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'QUEUED',
                 'notes' => 'Pembayaran QRIS berhasil dikonfirmasi otomatis oleh Midtrans.',
-                'created_at' => '2026-12-11 00:47:58',
+                'created_at' => '2026-12-11 00:47:58'
             ],
             [
                 'id' => 74,
@@ -605,7 +600,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'PROCESSING',
                 'notes' => 'Pesanan mulai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-11 00:48:44',
+                'created_at' => '2026-12-11 00:48:44'
             ],
             [
                 'id' => 75,
@@ -613,7 +608,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'COMPLETED',
                 'notes' => 'Pesanan selesai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-11 00:48:50',
+                'created_at' => '2026-12-11 00:48:50'
             ],
             [
                 'id' => 76,
@@ -621,7 +616,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran tunai yang akan dikonfirmasi kasir.',
-                'created_at' => '2026-12-11 00:55:16',
+                'created_at' => '2026-12-11 00:55:16'
             ],
             [
                 'id' => 77,
@@ -629,7 +624,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran QRIS melalui Midtrans.',
-                'created_at' => '2026-12-11 00:57:50',
+                'created_at' => '2026-12-11 00:57:50'
             ],
             [
                 'id' => 78,
@@ -637,7 +632,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'QUEUED',
                 'notes' => 'Pembayaran QRIS berhasil dikonfirmasi otomatis oleh Midtrans.',
-                'created_at' => '2026-12-11 00:58:17',
+                'created_at' => '2026-12-11 00:58:17'
             ],
             [
                 'id' => 79,
@@ -645,7 +640,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'PROCESSING',
                 'notes' => 'Pesanan mulai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-11 00:58:36',
+                'created_at' => '2026-12-11 00:58:36'
             ],
             [
                 'id' => 80,
@@ -653,7 +648,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'COMPLETED',
                 'notes' => 'Pesanan selesai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-11 01:00:15',
+                'created_at' => '2026-12-11 01:00:15'
             ],
             [
                 'id' => 81,
@@ -661,7 +656,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'CANCELLED',
                 'notes' => 'Pesanan dibatalkan otomatis karena pembayaran tidak diselesaikan dalam 5 menit.',
-                'created_at' => '2026-12-11 01:01:00',
+                'created_at' => '2026-12-11 01:01:00'
             ],
             [
                 'id' => 82,
@@ -669,7 +664,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran tunai yang akan dikonfirmasi kasir.',
-                'created_at' => '2026-12-16 17:20:11',
+                'created_at' => '2026-12-16 17:20:11'
             ],
             [
                 'id' => 83,
@@ -677,7 +672,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 1,
                 'status' => 'QUEUED',
                 'notes' => 'Pembayaran tunai diterima kasir. Pesanan diteruskan ke dapur.',
-                'created_at' => '2026-12-16 17:21:00',
+                'created_at' => '2026-12-16 17:21:00'
             ],
             [
                 'id' => 84,
@@ -685,7 +680,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'PROCESSING',
                 'notes' => 'Pesanan mulai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-16 17:22:34',
+                'created_at' => '2026-12-16 17:22:34'
             ],
             [
                 'id' => 85,
@@ -693,7 +688,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'COMPLETED',
                 'notes' => 'Pesanan selesai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-16 17:24:19',
+                'created_at' => '2026-12-16 17:24:19'
             ],
             [
                 'id' => 86,
@@ -701,7 +696,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => null,
                 'status' => 'WAITING_PAYMENT',
                 'notes' => 'Pesanan dibuat oleh pelanggan. Menunggu pembayaran tunai yang akan dikonfirmasi kasir.',
-                'created_at' => '2026-12-16 17:44:15',
+                'created_at' => '2026-12-16 17:44:15'
             ],
             [
                 'id' => 87,
@@ -709,7 +704,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 1,
                 'status' => 'QUEUED',
                 'notes' => 'Pembayaran tunai diterima kasir. Pesanan diteruskan ke dapur.',
-                'created_at' => '2026-12-16 17:44:38',
+                'created_at' => '2026-12-16 17:44:38'
             ],
             [
                 'id' => 88,
@@ -717,7 +712,7 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'PROCESSING',
                 'notes' => 'Pesanan mulai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-16 17:45:13',
+                'created_at' => '2026-12-16 17:45:13'
             ],
             [
                 'id' => 89,
@@ -725,16 +720,15 @@ class OrderStatusHistorySeeder extends Seeder
                 'user_id' => 2,
                 'status' => 'COMPLETED',
                 'notes' => 'Pesanan selesai dibuat oleh dapur/barista.',
-                'created_at' => '2026-12-16 17:45:27',
-            ],
+                'created_at' => '2026-12-16 17:45:27'
+            ]
         ];
 
-        Schema::disableForeignKeyConstraints();
-        DB::table('order_status_histories')->truncate();
-        Schema::enableForeignKeyConstraints();
-
+        // Aman dijalankan ulang: baris dengan primary/unique key yang sudah ada akan dilewati.
         foreach (array_chunk($rows, 100) as $chunk) {
-            DB::table('order_status_histories')->insert($chunk);
+            DB::table('order_status_histories')->insertOrIgnore($chunk);
         }
+
+        $this->command?->info('order_status_histories: ' . count($rows) . ' data diproses.');
     }
 }

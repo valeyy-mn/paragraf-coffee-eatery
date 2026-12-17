@@ -4,12 +4,7 @@ namespace Database\Seeders;
 
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
-use Illuminate\Support\Facades\Schema;
 
-/**
- * Di-generate dari dump database lokal `paragraf` (tabel `cash_transactions`, 3 baris).
- * ID asli dipertahankan supaya relasi foreign key tetap konsisten.
- */
 class CashTransactionSeeder extends Seeder
 {
     public function run(): void
@@ -18,7 +13,7 @@ class CashTransactionSeeder extends Seeder
             [
                 'id' => 1,
                 'cashier_session_id' => 1,
-                'user_id' => 1,
+                'user_id' => 2,
                 'type' => 'OUT',
                 'category' => 'Operasional',
                 'description' => 'beli token listrik',
@@ -26,12 +21,12 @@ class CashTransactionSeeder extends Seeder
                 'payment_type' => 'CASH',
                 'proof_path' => null,
                 'created_at' => '2026-12-01 10:43:35',
-                'updated_at' => '2026-12-01 10:43:35',
+                'updated_at' => '2026-12-01 10:43:35'
             ],
             [
                 'id' => 2,
                 'cashier_session_id' => 2,
-                'user_id' => 1,
+                'user_id' => 2,
                 'type' => 'OUT',
                 'category' => 'Penambahan Kas',
                 'description' => 'beli es batu',
@@ -39,7 +34,7 @@ class CashTransactionSeeder extends Seeder
                 'payment_type' => 'CASH',
                 'proof_path' => 'cash-transactions/MicsZC1Hg5kGRRl7PtSQ4PMs2tomNYcyt3pVBwLh.jpg',
                 'created_at' => '2026-12-01 10:47:26',
-                'updated_at' => '2026-12-01 10:47:26',
+                'updated_at' => '2026-12-01 10:47:26'
             ],
             [
                 'id' => 3,
@@ -52,16 +47,15 @@ class CashTransactionSeeder extends Seeder
                 'payment_type' => 'CASH',
                 'proof_path' => null,
                 'created_at' => '2026-12-02 00:18:21',
-                'updated_at' => '2026-12-02 00:18:21',
-            ],
+                'updated_at' => '2026-12-02 00:18:21'
+            ]
         ];
 
-        Schema::disableForeignKeyConstraints();
-        DB::table('cash_transactions')->truncate();
-        Schema::enableForeignKeyConstraints();
-
+        // Aman dijalankan ulang: baris dengan primary/unique key yang sudah ada akan dilewati.
         foreach (array_chunk($rows, 100) as $chunk) {
-            DB::table('cash_transactions')->insert($chunk);
+            DB::table('cash_transactions')->insertOrIgnore($chunk);
         }
+
+        $this->command?->info('cash_transactions: ' . count($rows) . ' data diproses.');
     }
 }

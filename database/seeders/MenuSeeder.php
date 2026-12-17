@@ -4,12 +4,7 @@ namespace Database\Seeders;
 
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
-use Illuminate\Support\Facades\Schema;
 
-/**
- * Di-generate dari dump database lokal `paragraf` (tabel `menus`, 125 baris).
- * ID asli dipertahankan supaya relasi foreign key tetap konsisten.
- */
 class MenuSeeder extends Seeder
 {
     public function run(): void
@@ -27,7 +22,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-11-18 19:39:17',
-                'updated_at' => '2026-12-08 21:14:06',
+                'updated_at' => '2026-12-08 21:14:06'
             ],
             [
                 'id' => 2,
@@ -41,7 +36,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 1,
                 'created_at' => '2026-11-18 23:28:45',
-                'updated_at' => '2026-12-08 21:13:51',
+                'updated_at' => '2026-12-08 21:13:51'
             ],
             [
                 'id' => 3,
@@ -55,7 +50,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-11-18 23:55:40',
-                'updated_at' => '2026-11-26 20:35:23',
+                'updated_at' => '2026-11-26 20:35:23'
             ],
             [
                 'id' => 4,
@@ -69,7 +64,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 1,
                 'created_at' => '2026-11-26 20:26:02',
-                'updated_at' => '2026-11-26 20:27:27',
+                'updated_at' => '2026-11-26 20:27:27'
             ],
             [
                 'id' => 5,
@@ -83,7 +78,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-11-26 20:28:37',
-                'updated_at' => '2026-11-26 20:28:37',
+                'updated_at' => '2026-11-26 20:28:37'
             ],
             [
                 'id' => 6,
@@ -97,7 +92,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 1,
                 'created_at' => '2026-12-08 19:05:53',
-                'updated_at' => '2026-12-08 19:28:36',
+                'updated_at' => '2026-12-08 19:28:36'
             ],
             [
                 'id' => 7,
@@ -111,7 +106,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 19:27:38',
-                'updated_at' => '2026-12-08 19:27:38',
+                'updated_at' => '2026-12-08 19:27:38'
             ],
             [
                 'id' => 8,
@@ -125,7 +120,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 19:29:15',
-                'updated_at' => '2026-12-08 19:29:15',
+                'updated_at' => '2026-12-08 19:29:15'
             ],
             [
                 'id' => 9,
@@ -139,7 +134,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 19:31:36',
-                'updated_at' => '2026-12-08 19:33:17',
+                'updated_at' => '2026-12-08 19:33:17'
             ],
             [
                 'id' => 10,
@@ -153,7 +148,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 1,
                 'created_at' => '2026-12-08 19:38:58',
-                'updated_at' => '2026-12-08 19:45:47',
+                'updated_at' => '2026-12-08 19:45:47'
             ],
             [
                 'id' => 11,
@@ -167,7 +162,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 19:39:57',
-                'updated_at' => '2026-12-08 19:39:57',
+                'updated_at' => '2026-12-08 19:39:57'
             ],
             [
                 'id' => 12,
@@ -181,7 +176,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 19:41:11',
-                'updated_at' => '2026-12-08 19:41:11',
+                'updated_at' => '2026-12-08 19:41:11'
             ],
             [
                 'id' => 13,
@@ -195,7 +190,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 19:42:33',
-                'updated_at' => '2026-12-08 19:42:33',
+                'updated_at' => '2026-12-08 19:42:33'
             ],
             [
                 'id' => 14,
@@ -209,7 +204,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 19:46:46',
-                'updated_at' => '2026-12-08 19:46:46',
+                'updated_at' => '2026-12-08 19:46:46'
             ],
             [
                 'id' => 15,
@@ -223,7 +218,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 19:48:04',
-                'updated_at' => '2026-12-08 19:48:04',
+                'updated_at' => '2026-12-08 19:48:04'
             ],
             [
                 'id' => 16,
@@ -237,7 +232,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 19:49:28',
-                'updated_at' => '2026-12-08 19:49:28',
+                'updated_at' => '2026-12-08 19:49:28'
             ],
             [
                 'id' => 17,
@@ -251,7 +246,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 19:50:32',
-                'updated_at' => '2026-12-08 19:50:32',
+                'updated_at' => '2026-12-08 19:50:32'
             ],
             [
                 'id' => 18,
@@ -265,7 +260,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 19:52:17',
-                'updated_at' => '2026-12-08 19:52:17',
+                'updated_at' => '2026-12-08 19:52:17'
             ],
             [
                 'id' => 19,
@@ -279,7 +274,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 19:59:12',
-                'updated_at' => '2026-12-08 19:59:12',
+                'updated_at' => '2026-12-08 19:59:12'
             ],
             [
                 'id' => 20,
@@ -293,7 +288,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 20:00:50',
-                'updated_at' => '2026-12-08 20:00:50',
+                'updated_at' => '2026-12-08 20:00:50'
             ],
             [
                 'id' => 21,
@@ -307,7 +302,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 20:09:54',
-                'updated_at' => '2026-12-08 20:09:54',
+                'updated_at' => '2026-12-08 20:09:54'
             ],
             [
                 'id' => 22,
@@ -321,7 +316,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 20:47:23',
-                'updated_at' => '2026-12-08 20:47:23',
+                'updated_at' => '2026-12-08 20:47:23'
             ],
             [
                 'id' => 23,
@@ -335,7 +330,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 20:48:30',
-                'updated_at' => '2026-12-08 20:48:30',
+                'updated_at' => '2026-12-08 20:48:30'
             ],
             [
                 'id' => 24,
@@ -349,7 +344,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 20:53:43',
-                'updated_at' => '2026-12-08 21:01:31',
+                'updated_at' => '2026-12-08 21:01:31'
             ],
             [
                 'id' => 25,
@@ -363,7 +358,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 20:58:23',
-                'updated_at' => '2026-12-08 21:01:19',
+                'updated_at' => '2026-12-08 21:01:19'
             ],
             [
                 'id' => 26,
@@ -377,7 +372,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 20:59:38',
-                'updated_at' => '2026-12-08 21:01:02',
+                'updated_at' => '2026-12-08 21:01:02'
             ],
             [
                 'id' => 27,
@@ -391,7 +386,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 1,
                 'created_at' => '2026-12-08 21:00:29',
-                'updated_at' => '2026-12-08 21:06:15',
+                'updated_at' => '2026-12-08 21:06:15'
             ],
             [
                 'id' => 28,
@@ -405,7 +400,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 21:03:42',
-                'updated_at' => '2026-12-08 21:03:42',
+                'updated_at' => '2026-12-08 21:03:42'
             ],
             [
                 'id' => 29,
@@ -419,7 +414,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 21:04:47',
-                'updated_at' => '2026-12-08 21:04:47',
+                'updated_at' => '2026-12-08 21:04:47'
             ],
             [
                 'id' => 30,
@@ -433,7 +428,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 21:06:02',
-                'updated_at' => '2026-12-08 21:06:02',
+                'updated_at' => '2026-12-08 21:06:02'
             ],
             [
                 'id' => 31,
@@ -447,7 +442,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 21:08:02',
-                'updated_at' => '2026-12-08 21:08:02',
+                'updated_at' => '2026-12-08 21:08:02'
             ],
             [
                 'id' => 32,
@@ -461,7 +456,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 21:18:42',
-                'updated_at' => '2026-12-08 21:18:42',
+                'updated_at' => '2026-12-08 21:18:42'
             ],
             [
                 'id' => 33,
@@ -475,7 +470,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 21:19:20',
-                'updated_at' => '2026-12-08 21:19:20',
+                'updated_at' => '2026-12-08 21:19:20'
             ],
             [
                 'id' => 34,
@@ -489,7 +484,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 1,
                 'created_at' => '2026-12-08 21:20:59',
-                'updated_at' => '2026-12-08 21:21:45',
+                'updated_at' => '2026-12-08 21:21:45'
             ],
             [
                 'id' => 35,
@@ -503,7 +498,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 21:25:40',
-                'updated_at' => '2026-12-08 21:25:40',
+                'updated_at' => '2026-12-08 21:25:40'
             ],
             [
                 'id' => 36,
@@ -517,7 +512,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 21:28:02',
-                'updated_at' => '2026-12-08 21:28:02',
+                'updated_at' => '2026-12-08 21:28:02'
             ],
             [
                 'id' => 37,
@@ -531,7 +526,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 21:29:04',
-                'updated_at' => '2026-12-08 21:29:04',
+                'updated_at' => '2026-12-08 21:29:04'
             ],
             [
                 'id' => 38,
@@ -545,7 +540,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 21:29:50',
-                'updated_at' => '2026-12-08 21:29:50',
+                'updated_at' => '2026-12-08 21:29:50'
             ],
             [
                 'id' => 39,
@@ -559,7 +554,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 21:32:37',
-                'updated_at' => '2026-12-08 21:32:37',
+                'updated_at' => '2026-12-08 21:32:37'
             ],
             [
                 'id' => 40,
@@ -573,7 +568,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 21:33:03',
-                'updated_at' => '2026-12-08 21:33:31',
+                'updated_at' => '2026-12-08 21:33:31'
             ],
             [
                 'id' => 41,
@@ -587,7 +582,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 21:34:39',
-                'updated_at' => '2026-12-08 21:34:39',
+                'updated_at' => '2026-12-08 21:34:39'
             ],
             [
                 'id' => 42,
@@ -601,7 +596,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 21:37:42',
-                'updated_at' => '2026-12-08 21:37:42',
+                'updated_at' => '2026-12-08 21:37:42'
             ],
             [
                 'id' => 43,
@@ -615,7 +610,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 21:40:07',
-                'updated_at' => '2026-12-08 21:40:07',
+                'updated_at' => '2026-12-08 21:40:07'
             ],
             [
                 'id' => 44,
@@ -629,7 +624,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 21:40:47',
-                'updated_at' => '2026-12-08 21:40:47',
+                'updated_at' => '2026-12-08 21:40:47'
             ],
             [
                 'id' => 45,
@@ -643,7 +638,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 21:42:34',
-                'updated_at' => '2026-12-08 21:42:34',
+                'updated_at' => '2026-12-08 21:42:34'
             ],
             [
                 'id' => 46,
@@ -657,7 +652,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 21:43:46',
-                'updated_at' => '2026-12-08 21:43:46',
+                'updated_at' => '2026-12-08 21:43:46'
             ],
             [
                 'id' => 47,
@@ -671,7 +666,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 21:46:02',
-                'updated_at' => '2026-12-08 21:46:02',
+                'updated_at' => '2026-12-08 21:46:02'
             ],
             [
                 'id' => 48,
@@ -685,7 +680,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 21:46:46',
-                'updated_at' => '2026-12-08 21:46:46',
+                'updated_at' => '2026-12-08 21:46:46'
             ],
             [
                 'id' => 49,
@@ -699,7 +694,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 23:40:48',
-                'updated_at' => '2026-12-08 23:40:48',
+                'updated_at' => '2026-12-08 23:40:48'
             ],
             [
                 'id' => 50,
@@ -713,7 +708,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 23:41:07',
-                'updated_at' => '2026-12-08 23:41:50',
+                'updated_at' => '2026-12-08 23:41:50'
             ],
             [
                 'id' => 51,
@@ -727,7 +722,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 1,
                 'created_at' => '2026-12-08 23:43:02',
-                'updated_at' => '2026-12-08 23:43:17',
+                'updated_at' => '2026-12-08 23:43:17'
             ],
             [
                 'id' => 52,
@@ -741,7 +736,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 23:46:10',
-                'updated_at' => '2026-12-08 23:46:10',
+                'updated_at' => '2026-12-08 23:46:10'
             ],
             [
                 'id' => 53,
@@ -755,7 +750,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 23:52:24',
-                'updated_at' => '2026-12-08 23:52:31',
+                'updated_at' => '2026-12-08 23:52:31'
             ],
             [
                 'id' => 54,
@@ -769,7 +764,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 23:53:26',
-                'updated_at' => '2026-12-08 23:53:26',
+                'updated_at' => '2026-12-08 23:53:26'
             ],
             [
                 'id' => 55,
@@ -783,7 +778,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 23:54:30',
-                'updated_at' => '2026-12-08 23:55:19',
+                'updated_at' => '2026-12-08 23:55:19'
             ],
             [
                 'id' => 56,
@@ -797,7 +792,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 23:55:49',
-                'updated_at' => '2026-12-08 23:55:49',
+                'updated_at' => '2026-12-08 23:55:49'
             ],
             [
                 'id' => 57,
@@ -811,7 +806,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 23:56:21',
-                'updated_at' => '2026-12-08 23:56:21',
+                'updated_at' => '2026-12-08 23:56:21'
             ],
             [
                 'id' => 58,
@@ -825,7 +820,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 23:56:51',
-                'updated_at' => '2026-12-08 23:56:51',
+                'updated_at' => '2026-12-08 23:56:51'
             ],
             [
                 'id' => 59,
@@ -839,7 +834,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 23:57:16',
-                'updated_at' => '2026-12-08 23:57:16',
+                'updated_at' => '2026-12-08 23:57:16'
             ],
             [
                 'id' => 60,
@@ -853,7 +848,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 23:58:38',
-                'updated_at' => '2026-12-08 23:58:38',
+                'updated_at' => '2026-12-08 23:58:38'
             ],
             [
                 'id' => 61,
@@ -867,7 +862,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-08 23:59:20',
-                'updated_at' => '2026-12-08 23:59:20',
+                'updated_at' => '2026-12-08 23:59:20'
             ],
             [
                 'id' => 62,
@@ -881,7 +876,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:00:10',
-                'updated_at' => '2026-12-09 00:00:10',
+                'updated_at' => '2026-12-09 00:00:10'
             ],
             [
                 'id' => 63,
@@ -895,7 +890,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:01:04',
-                'updated_at' => '2026-12-09 00:01:04',
+                'updated_at' => '2026-12-09 00:01:04'
             ],
             [
                 'id' => 64,
@@ -909,7 +904,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:01:40',
-                'updated_at' => '2026-12-09 00:01:40',
+                'updated_at' => '2026-12-09 00:01:40'
             ],
             [
                 'id' => 65,
@@ -923,7 +918,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:03:46',
-                'updated_at' => '2026-12-09 00:03:46',
+                'updated_at' => '2026-12-09 00:03:46'
             ],
             [
                 'id' => 66,
@@ -937,7 +932,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:04:35',
-                'updated_at' => '2026-12-09 00:04:35',
+                'updated_at' => '2026-12-09 00:04:35'
             ],
             [
                 'id' => 67,
@@ -951,7 +946,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:05:31',
-                'updated_at' => '2026-12-09 00:05:31',
+                'updated_at' => '2026-12-09 00:05:31'
             ],
             [
                 'id' => 68,
@@ -965,7 +960,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 1,
                 'created_at' => '2026-12-09 00:07:11',
-                'updated_at' => '2026-12-09 00:07:18',
+                'updated_at' => '2026-12-09 00:07:18'
             ],
             [
                 'id' => 69,
@@ -979,7 +974,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 1,
                 'created_at' => '2026-12-09 00:08:13',
-                'updated_at' => '2026-12-09 00:09:04',
+                'updated_at' => '2026-12-09 00:09:04'
             ],
             [
                 'id' => 70,
@@ -993,7 +988,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:11:29',
-                'updated_at' => '2026-12-09 00:11:29',
+                'updated_at' => '2026-12-09 00:11:29'
             ],
             [
                 'id' => 71,
@@ -1007,7 +1002,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:13:27',
-                'updated_at' => '2026-12-09 00:13:27',
+                'updated_at' => '2026-12-09 00:13:27'
             ],
             [
                 'id' => 72,
@@ -1021,7 +1016,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:14:13',
-                'updated_at' => '2026-12-09 00:14:13',
+                'updated_at' => '2026-12-09 00:14:13'
             ],
             [
                 'id' => 73,
@@ -1035,7 +1030,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:18:07',
-                'updated_at' => '2026-12-09 00:18:07',
+                'updated_at' => '2026-12-09 00:18:07'
             ],
             [
                 'id' => 74,
@@ -1049,7 +1044,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:19:12',
-                'updated_at' => '2026-12-09 00:19:12',
+                'updated_at' => '2026-12-09 00:19:12'
             ],
             [
                 'id' => 75,
@@ -1063,7 +1058,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:20:16',
-                'updated_at' => '2026-12-09 00:20:16',
+                'updated_at' => '2026-12-09 00:20:16'
             ],
             [
                 'id' => 76,
@@ -1077,7 +1072,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:21:05',
-                'updated_at' => '2026-12-09 00:21:05',
+                'updated_at' => '2026-12-09 00:21:05'
             ],
             [
                 'id' => 77,
@@ -1091,7 +1086,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:21:54',
-                'updated_at' => '2026-12-09 00:21:54',
+                'updated_at' => '2026-12-09 00:21:54'
             ],
             [
                 'id' => 78,
@@ -1105,7 +1100,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:22:45',
-                'updated_at' => '2026-12-09 00:22:45',
+                'updated_at' => '2026-12-09 00:22:45'
             ],
             [
                 'id' => 79,
@@ -1119,7 +1114,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:23:34',
-                'updated_at' => '2026-12-09 00:23:34',
+                'updated_at' => '2026-12-09 00:23:34'
             ],
             [
                 'id' => 80,
@@ -1133,7 +1128,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 1,
                 'created_at' => '2026-12-09 00:24:53',
-                'updated_at' => '2026-12-09 00:32:42',
+                'updated_at' => '2026-12-09 00:32:42'
             ],
             [
                 'id' => 81,
@@ -1147,7 +1142,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:34:53',
-                'updated_at' => '2026-12-09 00:34:53',
+                'updated_at' => '2026-12-09 00:34:53'
             ],
             [
                 'id' => 82,
@@ -1161,7 +1156,7 @@ class MenuSeeder extends Seeder
                 'option_config' => '{"disabled_options": ["fried_egg|Telur Dadar"]}',
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:35:42',
-                'updated_at' => '2026-12-10 08:31:53',
+                'updated_at' => '2026-12-10 08:31:53'
             ],
             [
                 'id' => 83,
@@ -1175,7 +1170,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:37:53',
-                'updated_at' => '2026-12-09 00:37:53',
+                'updated_at' => '2026-12-09 00:37:53'
             ],
             [
                 'id' => 84,
@@ -1189,7 +1184,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:39:43',
-                'updated_at' => '2026-12-09 00:39:43',
+                'updated_at' => '2026-12-09 00:39:43'
             ],
             [
                 'id' => 85,
@@ -1203,7 +1198,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:41:27',
-                'updated_at' => '2026-12-09 00:41:27',
+                'updated_at' => '2026-12-09 00:41:27'
             ],
             [
                 'id' => 86,
@@ -1217,7 +1212,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:42:53',
-                'updated_at' => '2026-12-09 00:42:53',
+                'updated_at' => '2026-12-09 00:42:53'
             ],
             [
                 'id' => 87,
@@ -1231,7 +1226,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:45:43',
-                'updated_at' => '2026-12-09 00:45:43',
+                'updated_at' => '2026-12-09 00:45:43'
             ],
             [
                 'id' => 88,
@@ -1245,7 +1240,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:46:39',
-                'updated_at' => '2026-12-09 00:46:39',
+                'updated_at' => '2026-12-09 00:46:39'
             ],
             [
                 'id' => 89,
@@ -1259,7 +1254,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 1,
                 'created_at' => '2026-12-09 00:49:32',
-                'updated_at' => '2026-12-09 00:49:32',
+                'updated_at' => '2026-12-09 00:49:32'
             ],
             [
                 'id' => 90,
@@ -1273,7 +1268,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:50:34',
-                'updated_at' => '2026-12-09 00:50:34',
+                'updated_at' => '2026-12-09 00:50:34'
             ],
             [
                 'id' => 91,
@@ -1287,7 +1282,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:52:15',
-                'updated_at' => '2026-12-09 00:52:15',
+                'updated_at' => '2026-12-09 00:52:15'
             ],
             [
                 'id' => 92,
@@ -1301,7 +1296,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:55:17',
-                'updated_at' => '2026-12-09 00:55:17',
+                'updated_at' => '2026-12-09 00:55:17'
             ],
             [
                 'id' => 93,
@@ -1315,7 +1310,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:58:17',
-                'updated_at' => '2026-12-09 00:58:17',
+                'updated_at' => '2026-12-09 00:58:17'
             ],
             [
                 'id' => 94,
@@ -1329,7 +1324,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 00:58:59',
-                'updated_at' => '2026-12-09 00:58:59',
+                'updated_at' => '2026-12-09 00:58:59'
             ],
             [
                 'id' => 95,
@@ -1343,7 +1338,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 01:00:09',
-                'updated_at' => '2026-12-09 01:00:09',
+                'updated_at' => '2026-12-09 01:00:09'
             ],
             [
                 'id' => 96,
@@ -1357,7 +1352,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 01:00:59',
-                'updated_at' => '2026-12-09 01:00:59',
+                'updated_at' => '2026-12-09 01:00:59'
             ],
             [
                 'id' => 97,
@@ -1371,7 +1366,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 01:01:44',
-                'updated_at' => '2026-12-09 01:01:44',
+                'updated_at' => '2026-12-09 01:01:44'
             ],
             [
                 'id' => 98,
@@ -1385,7 +1380,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 01:02:31',
-                'updated_at' => '2026-12-09 01:02:31',
+                'updated_at' => '2026-12-09 01:02:31'
             ],
             [
                 'id' => 99,
@@ -1399,7 +1394,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 01:03:41',
-                'updated_at' => '2026-12-09 01:03:41',
+                'updated_at' => '2026-12-09 01:03:41'
             ],
             [
                 'id' => 100,
@@ -1413,7 +1408,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 01:05:04',
-                'updated_at' => '2026-12-09 01:05:04',
+                'updated_at' => '2026-12-09 01:05:04'
             ],
             [
                 'id' => 101,
@@ -1427,7 +1422,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 01:05:48',
-                'updated_at' => '2026-12-09 01:05:48',
+                'updated_at' => '2026-12-09 01:05:48'
             ],
             [
                 'id' => 102,
@@ -1441,7 +1436,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 01:06:37',
-                'updated_at' => '2026-12-09 01:06:37',
+                'updated_at' => '2026-12-09 01:06:37'
             ],
             [
                 'id' => 103,
@@ -1455,7 +1450,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 01:07:35',
-                'updated_at' => '2026-12-09 01:07:35',
+                'updated_at' => '2026-12-09 01:07:35'
             ],
             [
                 'id' => 104,
@@ -1469,7 +1464,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 01:08:17',
-                'updated_at' => '2026-12-09 01:08:17',
+                'updated_at' => '2026-12-09 01:08:17'
             ],
             [
                 'id' => 105,
@@ -1483,7 +1478,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 01:09:44',
-                'updated_at' => '2026-12-09 01:09:44',
+                'updated_at' => '2026-12-09 01:09:44'
             ],
             [
                 'id' => 106,
@@ -1497,7 +1492,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 01:10:15',
-                'updated_at' => '2026-12-09 01:10:15',
+                'updated_at' => '2026-12-09 01:10:15'
             ],
             [
                 'id' => 107,
@@ -1511,7 +1506,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 01:10:57',
-                'updated_at' => '2026-12-09 01:10:57',
+                'updated_at' => '2026-12-09 01:10:57'
             ],
             [
                 'id' => 108,
@@ -1525,7 +1520,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 1,
                 'created_at' => '2026-12-09 01:11:32',
-                'updated_at' => '2026-12-09 01:11:40',
+                'updated_at' => '2026-12-09 01:11:40'
             ],
             [
                 'id' => 109,
@@ -1539,7 +1534,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 01:12:29',
-                'updated_at' => '2026-12-09 01:12:29',
+                'updated_at' => '2026-12-09 01:12:29'
             ],
             [
                 'id' => 110,
@@ -1553,7 +1548,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 20:05:57',
-                'updated_at' => '2026-12-09 20:05:57',
+                'updated_at' => '2026-12-09 20:05:57'
             ],
             [
                 'id' => 111,
@@ -1567,7 +1562,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 21:16:39',
-                'updated_at' => '2026-12-09 21:16:39',
+                'updated_at' => '2026-12-09 21:16:39'
             ],
             [
                 'id' => 112,
@@ -1581,7 +1576,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 21:17:13',
-                'updated_at' => '2026-12-09 21:17:13',
+                'updated_at' => '2026-12-09 21:17:13'
             ],
             [
                 'id' => 113,
@@ -1595,7 +1590,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 21:17:41',
-                'updated_at' => '2026-12-09 21:17:41',
+                'updated_at' => '2026-12-09 21:17:41'
             ],
             [
                 'id' => 114,
@@ -1609,7 +1604,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 21:19:08',
-                'updated_at' => '2026-12-09 21:19:08',
+                'updated_at' => '2026-12-09 21:19:08'
             ],
             [
                 'id' => 115,
@@ -1623,7 +1618,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 21:31:30',
-                'updated_at' => '2026-12-09 21:35:11',
+                'updated_at' => '2026-12-09 21:35:11'
             ],
             [
                 'id' => 116,
@@ -1637,7 +1632,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 21:37:12',
-                'updated_at' => '2026-12-09 21:37:12',
+                'updated_at' => '2026-12-09 21:37:12'
             ],
             [
                 'id' => 117,
@@ -1651,7 +1646,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 21:41:53',
-                'updated_at' => '2026-12-09 21:41:53',
+                'updated_at' => '2026-12-09 21:41:53'
             ],
             [
                 'id' => 118,
@@ -1665,7 +1660,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 21:43:19',
-                'updated_at' => '2026-12-09 23:31:50',
+                'updated_at' => '2026-12-09 23:31:50'
             ],
             [
                 'id' => 119,
@@ -1679,7 +1674,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 23:32:31',
-                'updated_at' => '2026-12-09 23:32:31',
+                'updated_at' => '2026-12-09 23:32:31'
             ],
             [
                 'id' => 120,
@@ -1693,7 +1688,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 23:33:47',
-                'updated_at' => '2026-12-09 23:33:47',
+                'updated_at' => '2026-12-09 23:33:47'
             ],
             [
                 'id' => 121,
@@ -1707,7 +1702,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 23:35:06',
-                'updated_at' => '2026-12-09 23:35:06',
+                'updated_at' => '2026-12-09 23:35:06'
             ],
             [
                 'id' => 122,
@@ -1721,7 +1716,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 23:38:33',
-                'updated_at' => '2026-12-09 23:40:33',
+                'updated_at' => '2026-12-09 23:40:33'
             ],
             [
                 'id' => 123,
@@ -1735,7 +1730,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 23:41:56',
-                'updated_at' => '2026-12-09 23:41:56',
+                'updated_at' => '2026-12-09 23:41:56'
             ],
             [
                 'id' => 124,
@@ -1749,7 +1744,7 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 23:43:37',
-                'updated_at' => '2026-12-09 23:43:37',
+                'updated_at' => '2026-12-09 23:43:37'
             ],
             [
                 'id' => 125,
@@ -1763,16 +1758,15 @@ class MenuSeeder extends Seeder
                 'option_config' => null,
                 'is_bestseller' => 0,
                 'created_at' => '2026-12-09 23:44:26',
-                'updated_at' => '2026-12-09 23:44:26',
-            ],
+                'updated_at' => '2026-12-09 23:44:26'
+            ]
         ];
 
-        Schema::disableForeignKeyConstraints();
-        DB::table('menus')->truncate();
-        Schema::enableForeignKeyConstraints();
-
+        // Aman dijalankan ulang: baris dengan primary/unique key yang sudah ada akan dilewati.
         foreach (array_chunk($rows, 100) as $chunk) {
-            DB::table('menus')->insert($chunk);
+            DB::table('menus')->insertOrIgnore($chunk);
         }
+
+        $this->command?->info('menus: ' . count($rows) . ' data diproses.');
     }
 }

@@ -4,12 +4,7 @@ namespace Database\Seeders;
 
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
-use Illuminate\Support\Facades\Schema;
 
-/**
- * Di-generate dari dump database lokal `paragraf` (tabel `order_details`, 27 baris).
- * ID asli dipertahankan supaya relasi foreign key tetap konsisten.
- */
 class OrderDetailSeeder extends Seeder
 {
     public function run(): void
@@ -29,7 +24,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '43000.00',
                 'notes' => '',
                 'created_at' => '2026-11-24 20:50:28',
-                'updated_at' => '2026-11-24 20:50:28',
+                'updated_at' => '2026-11-24 20:50:28'
             ],
             [
                 'id' => 2,
@@ -45,7 +40,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '76000.00',
                 'notes' => '',
                 'created_at' => '2026-11-24 21:07:41',
-                'updated_at' => '2026-11-24 21:07:41',
+                'updated_at' => '2026-11-24 21:07:41'
             ],
             [
                 'id' => 3,
@@ -61,7 +56,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '25000.00',
                 'notes' => '',
                 'created_at' => '2026-11-24 21:36:06',
-                'updated_at' => '2026-11-24 21:36:06',
+                'updated_at' => '2026-11-24 21:36:06'
             ],
             [
                 'id' => 4,
@@ -77,7 +72,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '25000.00',
                 'notes' => '',
                 'created_at' => '2026-11-25 01:02:56',
-                'updated_at' => '2026-11-25 01:02:56',
+                'updated_at' => '2026-11-25 01:02:56'
             ],
             [
                 'id' => 5,
@@ -93,7 +88,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '25000.00',
                 'notes' => '',
                 'created_at' => '2026-11-25 01:02:56',
-                'updated_at' => '2026-11-25 01:02:56',
+                'updated_at' => '2026-11-25 01:02:56'
             ],
             [
                 'id' => 6,
@@ -109,7 +104,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '30000.00',
                 'notes' => 'less ice',
                 'created_at' => '2026-11-25 22:56:26',
-                'updated_at' => '2026-11-25 22:56:26',
+                'updated_at' => '2026-11-25 22:56:26'
             ],
             [
                 'id' => 7,
@@ -125,7 +120,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '30000.00',
                 'notes' => '',
                 'created_at' => '2026-11-26 00:43:33',
-                'updated_at' => '2026-11-26 00:43:33',
+                'updated_at' => '2026-11-26 00:43:33'
             ],
             [
                 'id' => 8,
@@ -141,7 +136,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '43000.00',
                 'notes' => '',
                 'created_at' => '2026-11-26 00:55:47',
-                'updated_at' => '2026-11-26 00:55:47',
+                'updated_at' => '2026-11-26 00:55:47'
             ],
             [
                 'id' => 9,
@@ -157,7 +152,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '43000.00',
                 'notes' => '',
                 'created_at' => '2026-11-26 06:23:36',
-                'updated_at' => '2026-11-26 06:23:36',
+                'updated_at' => '2026-11-26 06:23:36'
             ],
             [
                 'id' => 10,
@@ -173,7 +168,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '30000.00',
                 'notes' => '',
                 'created_at' => '2026-12-01 10:48:56',
-                'updated_at' => '2026-12-01 10:48:56',
+                'updated_at' => '2026-12-01 10:48:56'
             ],
             [
                 'id' => 11,
@@ -189,7 +184,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '125000.00',
                 'notes' => '',
                 'created_at' => '2026-12-01 10:53:44',
-                'updated_at' => '2026-12-01 10:53:44',
+                'updated_at' => '2026-12-01 10:53:44'
             ],
             [
                 'id' => 12,
@@ -205,7 +200,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '25000.00',
                 'notes' => '',
                 'created_at' => '2026-12-01 11:46:04',
-                'updated_at' => '2026-12-01 11:46:04',
+                'updated_at' => '2026-12-01 11:46:04'
             ],
             [
                 'id' => 13,
@@ -221,7 +216,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '25000.00',
                 'notes' => '',
                 'created_at' => '2026-12-01 22:55:03',
-                'updated_at' => '2026-12-01 22:55:03',
+                'updated_at' => '2026-12-01 22:55:03'
             ],
             [
                 'id' => 14,
@@ -237,7 +232,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '25000.00',
                 'notes' => '',
                 'created_at' => '2026-12-02 00:32:24',
-                'updated_at' => '2026-12-02 00:32:24',
+                'updated_at' => '2026-12-02 00:32:24'
             ],
             [
                 'id' => 15,
@@ -253,7 +248,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '50000.00',
                 'notes' => '',
                 'created_at' => '2026-12-06 08:35:00',
-                'updated_at' => '2026-12-06 08:35:00',
+                'updated_at' => '2026-12-06 08:35:00'
             ],
             [
                 'id' => 16,
@@ -269,7 +264,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '25000.00',
                 'notes' => '',
                 'created_at' => '2026-12-06 10:05:06',
-                'updated_at' => '2026-12-06 10:05:06',
+                'updated_at' => '2026-12-06 10:05:06'
             ],
             [
                 'id' => 17,
@@ -285,7 +280,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '25000.00',
                 'notes' => '',
                 'created_at' => '2026-12-06 18:45:55',
-                'updated_at' => '2026-12-06 18:45:55',
+                'updated_at' => '2026-12-06 18:45:55'
             ],
             [
                 'id' => 18,
@@ -301,7 +296,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '22000.00',
                 'notes' => '',
                 'created_at' => '2026-12-10 11:25:34',
-                'updated_at' => '2026-12-10 11:25:34',
+                'updated_at' => '2026-12-10 11:25:34'
             ],
             [
                 'id' => 19,
@@ -317,7 +312,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '48000.00',
                 'notes' => '',
                 'created_at' => '2026-12-10 17:43:16',
-                'updated_at' => '2026-12-10 17:43:16',
+                'updated_at' => '2026-12-10 17:43:16'
             ],
             [
                 'id' => 20,
@@ -333,7 +328,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '31000.00',
                 'notes' => '',
                 'created_at' => '2026-12-10 21:14:20',
-                'updated_at' => '2026-12-10 21:14:20',
+                'updated_at' => '2026-12-10 21:14:20'
             ],
             [
                 'id' => 21,
@@ -349,7 +344,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '28000.00',
                 'notes' => '',
                 'created_at' => '2026-12-10 21:29:16',
-                'updated_at' => '2026-12-10 21:29:16',
+                'updated_at' => '2026-12-10 21:29:16'
             ],
             [
                 'id' => 22,
@@ -365,7 +360,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '33000.00',
                 'notes' => '',
                 'created_at' => '2026-12-10 21:50:34',
-                'updated_at' => '2026-12-10 21:50:34',
+                'updated_at' => '2026-12-10 21:50:34'
             ],
             [
                 'id' => 23,
@@ -381,7 +376,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '33000.00',
                 'notes' => '',
                 'created_at' => '2026-12-11 00:46:20',
-                'updated_at' => '2026-12-11 00:46:20',
+                'updated_at' => '2026-12-11 00:46:20'
             ],
             [
                 'id' => 24,
@@ -397,7 +392,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '26000.00',
                 'notes' => '',
                 'created_at' => '2026-12-11 00:55:16',
-                'updated_at' => '2026-12-11 00:55:16',
+                'updated_at' => '2026-12-11 00:55:16'
             ],
             [
                 'id' => 25,
@@ -413,7 +408,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '28000.00',
                 'notes' => '',
                 'created_at' => '2026-12-11 00:57:50',
-                'updated_at' => '2026-12-11 00:57:50',
+                'updated_at' => '2026-12-11 00:57:50'
             ],
             [
                 'id' => 26,
@@ -429,7 +424,7 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '28000.00',
                 'notes' => '',
                 'created_at' => '2026-12-16 17:20:11',
-                'updated_at' => '2026-12-16 17:20:11',
+                'updated_at' => '2026-12-16 17:20:11'
             ],
             [
                 'id' => 27,
@@ -445,16 +440,15 @@ class OrderDetailSeeder extends Seeder
                 'subtotal' => '105000.00',
                 'notes' => '',
                 'created_at' => '2026-12-16 17:44:15',
-                'updated_at' => '2026-12-16 17:44:15',
-            ],
+                'updated_at' => '2026-12-16 17:44:15'
+            ]
         ];
 
-        Schema::disableForeignKeyConstraints();
-        DB::table('order_details')->truncate();
-        Schema::enableForeignKeyConstraints();
-
+        // Aman dijalankan ulang: baris dengan primary/unique key yang sudah ada akan dilewati.
         foreach (array_chunk($rows, 100) as $chunk) {
-            DB::table('order_details')->insert($chunk);
+            DB::table('order_details')->insertOrIgnore($chunk);
         }
+
+        $this->command?->info('order_details: ' . count($rows) . ' data diproses.');
     }
 }

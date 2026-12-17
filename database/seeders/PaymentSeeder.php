@@ -4,12 +4,7 @@ namespace Database\Seeders;
 
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
-use Illuminate\Support\Facades\Schema;
 
-/**
- * Di-generate dari dump database lokal `paragraf` (tabel `payments`, 26 baris).
- * ID asli dipertahankan supaya relasi foreign key tetap konsisten.
- */
 class PaymentSeeder extends Seeder
 {
     public function run(): void
@@ -32,7 +27,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => null,
                 'midtrans_transaction_status' => null,
                 'verified_at' => '2026-11-26 10:46:22',
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 2,
@@ -51,7 +46,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => null,
                 'midtrans_transaction_status' => 'expire',
                 'verified_at' => null,
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 3,
@@ -70,7 +65,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => null,
                 'midtrans_transaction_status' => 'expire',
                 'verified_at' => null,
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 4,
@@ -89,7 +84,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => null,
                 'midtrans_transaction_status' => null,
                 'verified_at' => '2026-12-01 11:46:37',
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 5,
@@ -108,7 +103,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => null,
                 'midtrans_transaction_status' => null,
                 'verified_at' => '2026-12-01 11:47:17',
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 6,
@@ -127,7 +122,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => null,
                 'midtrans_transaction_status' => null,
                 'verified_at' => '2026-11-26 10:46:56',
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 7,
@@ -146,7 +141,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => null,
                 'midtrans_transaction_status' => null,
                 'verified_at' => '2026-11-26 11:06:57',
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 8,
@@ -165,7 +160,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => null,
                 'midtrans_transaction_status' => null,
                 'verified_at' => '2026-12-01 11:13:47',
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 9,
@@ -184,7 +179,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => null,
                 'midtrans_transaction_status' => null,
                 'verified_at' => '2026-12-01 10:49:21',
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 10,
@@ -203,7 +198,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => null,
                 'midtrans_transaction_status' => null,
                 'verified_at' => '2026-12-01 10:54:06',
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 11,
@@ -222,7 +217,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => null,
                 'midtrans_transaction_status' => null,
                 'verified_at' => '2026-12-01 11:46:22',
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 12,
@@ -241,7 +236,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => null,
                 'midtrans_transaction_status' => null,
                 'verified_at' => '2026-12-01 22:55:19',
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 13,
@@ -260,7 +255,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => null,
                 'midtrans_transaction_status' => null,
                 'verified_at' => '2026-12-02 00:32:38',
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 14,
@@ -279,7 +274,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => null,
                 'midtrans_transaction_status' => 'expire',
                 'verified_at' => null,
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 15,
@@ -298,7 +293,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => '515435ad-dd62-4b9a-9111-f42250208aba',
                 'midtrans_transaction_status' => 'settlement',
                 'verified_at' => null,
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 16,
@@ -317,7 +312,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => 'bd00463e-1e4e-4a67-881a-0653a3e47825',
                 'midtrans_transaction_status' => 'settlement',
                 'verified_at' => null,
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 17,
@@ -336,7 +331,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => null,
                 'midtrans_transaction_status' => 'expire',
                 'verified_at' => null,
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 18,
@@ -355,7 +350,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => null,
                 'midtrans_transaction_status' => 'expire',
                 'verified_at' => null,
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 19,
@@ -374,7 +369,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => null,
                 'midtrans_transaction_status' => 'expire',
                 'verified_at' => null,
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 20,
@@ -393,7 +388,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => null,
                 'midtrans_transaction_status' => 'expire',
                 'verified_at' => null,
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 21,
@@ -412,7 +407,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => '8f97a9fb-6c07-4b78-92bd-55109c4042b6',
                 'midtrans_transaction_status' => 'settlement',
                 'verified_at' => null,
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 22,
@@ -431,7 +426,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => '99aec7e6-7449-43c3-b778-5a1697e42af5',
                 'midtrans_transaction_status' => 'settlement',
                 'verified_at' => null,
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 23,
@@ -450,7 +445,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => null,
                 'midtrans_transaction_status' => null,
                 'verified_at' => null,
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 24,
@@ -469,7 +464,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => '5ecd3a3b-2609-4cb8-b778-d8f9ab43d69f',
                 'midtrans_transaction_status' => 'settlement',
                 'verified_at' => null,
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 25,
@@ -488,7 +483,7 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => null,
                 'midtrans_transaction_status' => null,
                 'verified_at' => '2026-12-16 17:21:00',
-                'rejection_reason' => null,
+                'rejection_reason' => null
             ],
             [
                 'id' => 26,
@@ -507,16 +502,15 @@ class PaymentSeeder extends Seeder
                 'midtrans_transaction_id' => null,
                 'midtrans_transaction_status' => null,
                 'verified_at' => '2026-12-16 17:44:38',
-                'rejection_reason' => null,
-            ],
+                'rejection_reason' => null
+            ]
         ];
 
-        Schema::disableForeignKeyConstraints();
-        DB::table('payments')->truncate();
-        Schema::enableForeignKeyConstraints();
-
+        // Aman dijalankan ulang: baris dengan primary/unique key yang sudah ada akan dilewati.
         foreach (array_chunk($rows, 100) as $chunk) {
-            DB::table('payments')->insert($chunk);
+            DB::table('payments')->insertOrIgnore($chunk);
         }
+
+        $this->command?->info('payments: ' . count($rows) . ' data diproses.');
     }
 }

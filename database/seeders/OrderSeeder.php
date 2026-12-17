@@ -4,12 +4,7 @@ namespace Database\Seeders;
 
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
-use Illuminate\Support\Facades\Schema;
 
-/**
- * Di-generate dari dump database lokal `paragraf` (tabel `orders`, 26 baris).
- * ID asli dipertahankan supaya relasi foreign key tetap konsisten.
- */
 class OrderSeeder extends Seeder
 {
     public function run(): void
@@ -18,7 +13,7 @@ class OrderSeeder extends Seeder
             [
                 'id' => 1,
                 'table_id' => 4,
-                'cashier_id' => 1,
+                'cashier_id' => 2,
                 'order_code' => 'PGF-261125-TW901P',
                 'tracking_token' => 'im0EzevBL5AjB13rDGzdq5jOsCA0vwTEvqiwMKPUDcWI9Z4LP8Wmjh7oZFBzrFQA',
                 'checkout_token' => 'x19Y57XYEOnixkAOfrgTblHCWSwi6yvpmux70NIlIBcryTsdBAyGtKLyzqqdVPQW',
@@ -30,7 +25,7 @@ class OrderSeeder extends Seeder
                 'order_status' => 'COMPLETED',
                 'notes' => null,
                 'created_at' => '2026-11-24 20:50:28',
-                'updated_at' => '2026-11-26 10:49:24',
+                'updated_at' => '2026-11-26 10:49:24'
             ],
             [
                 'id' => 2,
@@ -47,7 +42,7 @@ class OrderSeeder extends Seeder
                 'order_status' => 'CANCELLED',
                 'notes' => null,
                 'created_at' => '2026-11-24 21:07:41',
-                'updated_at' => '2026-12-10 12:13:00',
+                'updated_at' => '2026-12-10 12:13:00'
             ],
             [
                 'id' => 3,
@@ -64,12 +59,12 @@ class OrderSeeder extends Seeder
                 'order_status' => 'CANCELLED',
                 'notes' => null,
                 'created_at' => '2026-11-24 21:36:06',
-                'updated_at' => '2026-12-10 12:13:00',
+                'updated_at' => '2026-12-10 12:13:00'
             ],
             [
                 'id' => 4,
                 'table_id' => 4,
-                'cashier_id' => 1,
+                'cashier_id' => 2,
                 'order_code' => 'PGF-261125-WNWURI',
                 'tracking_token' => '2BoPZ3Ef9qnjc9znpYG7iTnutBQTrQISNkMUpBUut6L2ZhYIC8UElYv6HQPKK0KH',
                 'checkout_token' => 'nMdYn50Ry2gXGfrIN9DmbLCXKCDPDWNz2doQtjzAYnTQshu0WKx9rQ6FxV7Rh5Bg',
@@ -81,12 +76,12 @@ class OrderSeeder extends Seeder
                 'order_status' => 'COMPLETED',
                 'notes' => null,
                 'created_at' => '2026-11-25 01:02:56',
-                'updated_at' => '2026-12-10 17:20:39',
+                'updated_at' => '2026-12-10 17:20:39'
             ],
             [
                 'id' => 5,
                 'table_id' => 2,
-                'cashier_id' => 1,
+                'cashier_id' => 2,
                 'order_code' => 'PGF-261126-KZG05Z',
                 'tracking_token' => 'SnRGzbQvNOF1vazaL3XNgAClOR64coJ532jwxuomSzjjfevjACO8Zsjk2II8ymXK',
                 'checkout_token' => 'eFy7vX9K4QsMfp1HtuUXLpecQp70jBSHEARFQ7uU819w03jY1QXWY0Mu4f3uj1Rc',
@@ -98,12 +93,12 @@ class OrderSeeder extends Seeder
                 'order_status' => 'COMPLETED',
                 'notes' => null,
                 'created_at' => '2026-11-25 22:56:26',
-                'updated_at' => '2026-12-01 23:32:00',
+                'updated_at' => '2026-12-01 23:32:00'
             ],
             [
                 'id' => 6,
                 'table_id' => null,
-                'cashier_id' => 1,
+                'cashier_id' => 2,
                 'order_code' => 'PGF-261126-JIRO5C',
                 'tracking_token' => 'L19eDNi4BlTIQr82BltCWP4oK4VDDnyniKnMffGlVixmywQ7GPCUVrTUq9j6cFZz',
                 'checkout_token' => 'uMJ6VZAanoLMSEWnAhl8oeg7mPv0vyX1jYok0X7IKeJwJnTDDLqGY6rQs2twEOsL',
@@ -115,12 +110,12 @@ class OrderSeeder extends Seeder
                 'order_status' => 'COMPLETED',
                 'notes' => null,
                 'created_at' => '2026-11-26 00:43:33',
-                'updated_at' => '2026-11-26 10:49:37',
+                'updated_at' => '2026-11-26 10:49:37'
             ],
             [
                 'id' => 7,
                 'table_id' => 1,
-                'cashier_id' => 1,
+                'cashier_id' => 2,
                 'order_code' => 'PGF-261126-AHY1EM',
                 'tracking_token' => 'iEFHbBuWKrRL04t2Gg7k1F1Jyd5oMl3eKKSeV2SCGKWw5WJgWyrd543xsYNek8i2',
                 'checkout_token' => 'eyOhrA9QzyP7x4pXJvbe2zT9R2BByvIRSYhal7JrUSWxgjpE4blTfELLaMrMZ7o6',
@@ -132,12 +127,12 @@ class OrderSeeder extends Seeder
                 'order_status' => 'COMPLETED',
                 'notes' => null,
                 'created_at' => '2026-11-26 00:55:47',
-                'updated_at' => '2026-12-01 10:50:33',
+                'updated_at' => '2026-12-01 10:50:33'
             ],
             [
                 'id' => 8,
                 'table_id' => 1,
-                'cashier_id' => 1,
+                'cashier_id' => 2,
                 'order_code' => 'PGF-261126-VJGB4D',
                 'tracking_token' => 'D6rOXWYTD4AamxVil9pM33x6JTGVoSmpkAkXhxpE1fubIkUjWA808JrHchQrNQ6G',
                 'checkout_token' => 'q5nCTWkP5xpUcLwVGLcTyLnKNtGGyt2YRHje1XGdYaFRz0o5PSOL19oj3DgSfBOw',
@@ -149,12 +144,12 @@ class OrderSeeder extends Seeder
                 'order_status' => 'COMPLETED',
                 'notes' => null,
                 'created_at' => '2026-11-26 06:23:36',
-                'updated_at' => '2026-12-01 11:44:25',
+                'updated_at' => '2026-12-01 11:44:25'
             ],
             [
                 'id' => 9,
                 'table_id' => 1,
-                'cashier_id' => 1,
+                'cashier_id' => 2,
                 'order_code' => 'PGF-261201-S7MGRN',
                 'tracking_token' => 'MIdYf5tOSvc8zgqpLsSMQ0EyrqZ7UUQCV42YXcZGClSjhR22i1C2K4luu0QoIDhN',
                 'checkout_token' => 'nkNKcfq0jrSDqKmcTbpCJ0G0TLMJS4SqbbeVBzKg93uclkrPEtdpSseXzKL5Hhnx',
@@ -166,12 +161,12 @@ class OrderSeeder extends Seeder
                 'order_status' => 'COMPLETED',
                 'notes' => null,
                 'created_at' => '2026-12-01 10:48:56',
-                'updated_at' => '2026-12-01 10:50:40',
+                'updated_at' => '2026-12-01 10:50:40'
             ],
             [
                 'id' => 10,
                 'table_id' => 5,
-                'cashier_id' => 1,
+                'cashier_id' => 2,
                 'order_code' => 'PGF-261201-YGMSPK',
                 'tracking_token' => 'wedZPSnDCl4Q8QqGdlMj18f07szR6ws3LVzUKcuaUpLc8Nd0ItANmSY9QXgTrIvY',
                 'checkout_token' => 'jusXUdlCC3yCsRwfcM4amdsiDfmBJlaIMsqSgwo8FRaKcRP508WjOr1cvLHTNf7V',
@@ -183,12 +178,12 @@ class OrderSeeder extends Seeder
                 'order_status' => 'COMPLETED',
                 'notes' => null,
                 'created_at' => '2026-12-01 10:53:44',
-                'updated_at' => '2026-12-01 10:54:42',
+                'updated_at' => '2026-12-01 10:54:42'
             ],
             [
                 'id' => 11,
                 'table_id' => 1,
-                'cashier_id' => 1,
+                'cashier_id' => 2,
                 'order_code' => 'PGF-261201-KFOKW0',
                 'tracking_token' => '5DkMdPZcYw2tlNBL0yjU8BddnoY0DHtS5PFhLJ4XQmvUcl42qp8jvC3ZMs2Ys0gp',
                 'checkout_token' => 'wAcVRpHdyCOJnwHJORo0mCyl6hfPTlDCALgUdC99yuMwowtc9eqUcAr0pfjCEf4x',
@@ -200,12 +195,12 @@ class OrderSeeder extends Seeder
                 'order_status' => 'COMPLETED',
                 'notes' => null,
                 'created_at' => '2026-12-01 11:46:04',
-                'updated_at' => '2026-12-01 11:47:54',
+                'updated_at' => '2026-12-01 11:47:54'
             ],
             [
                 'id' => 12,
                 'table_id' => 4,
-                'cashier_id' => 1,
+                'cashier_id' => 2,
                 'order_code' => 'PGF-261202-JLOAY5',
                 'tracking_token' => 'FTFwCroa2e2ersW1AMFol0yTdGmybCLJWaMQkNeVI1wb2XZaMcf5hofXz6wGkQFn',
                 'checkout_token' => 'Ocd5sdZcYXjpQWmBNdZZoiAAkFEqft0AQXkTuM4jNGkbqEq2o6GNo7qVaxfpI18P',
@@ -217,7 +212,7 @@ class OrderSeeder extends Seeder
                 'order_status' => 'COMPLETED',
                 'notes' => null,
                 'created_at' => '2026-12-01 22:55:03',
-                'updated_at' => '2026-12-01 23:24:10',
+                'updated_at' => '2026-12-01 23:24:10'
             ],
             [
                 'id' => 13,
@@ -234,7 +229,7 @@ class OrderSeeder extends Seeder
                 'order_status' => 'COMPLETED',
                 'notes' => null,
                 'created_at' => '2026-12-02 00:32:24',
-                'updated_at' => '2026-12-02 00:33:26',
+                'updated_at' => '2026-12-02 00:33:26'
             ],
             [
                 'id' => 14,
@@ -251,7 +246,7 @@ class OrderSeeder extends Seeder
                 'order_status' => 'CANCELLED',
                 'notes' => null,
                 'created_at' => '2026-12-06 08:35:00',
-                'updated_at' => '2026-12-10 12:13:00',
+                'updated_at' => '2026-12-10 12:13:00'
             ],
             [
                 'id' => 15,
@@ -268,7 +263,7 @@ class OrderSeeder extends Seeder
                 'order_status' => 'COMPLETED',
                 'notes' => null,
                 'created_at' => '2026-12-06 10:05:06',
-                'updated_at' => '2026-12-06 10:07:11',
+                'updated_at' => '2026-12-06 10:07:11'
             ],
             [
                 'id' => 16,
@@ -285,7 +280,7 @@ class OrderSeeder extends Seeder
                 'order_status' => 'COMPLETED',
                 'notes' => null,
                 'created_at' => '2026-12-06 18:45:54',
-                'updated_at' => '2026-12-10 17:20:31',
+                'updated_at' => '2026-12-10 17:20:31'
             ],
             [
                 'id' => 17,
@@ -302,7 +297,7 @@ class OrderSeeder extends Seeder
                 'order_status' => 'CANCELLED',
                 'notes' => null,
                 'created_at' => '2026-12-10 11:25:34',
-                'updated_at' => '2026-12-10 12:13:00',
+                'updated_at' => '2026-12-10 12:13:00'
             ],
             [
                 'id' => 18,
@@ -319,7 +314,7 @@ class OrderSeeder extends Seeder
                 'order_status' => 'CANCELLED',
                 'notes' => null,
                 'created_at' => '2026-12-10 17:43:16',
-                'updated_at' => '2026-12-10 17:59:02',
+                'updated_at' => '2026-12-10 17:59:02'
             ],
             [
                 'id' => 19,
@@ -336,7 +331,7 @@ class OrderSeeder extends Seeder
                 'order_status' => 'CANCELLED',
                 'notes' => null,
                 'created_at' => '2026-12-10 21:14:20',
-                'updated_at' => '2026-12-10 21:20:00',
+                'updated_at' => '2026-12-10 21:20:00'
             ],
             [
                 'id' => 20,
@@ -353,7 +348,7 @@ class OrderSeeder extends Seeder
                 'order_status' => 'CANCELLED',
                 'notes' => null,
                 'created_at' => '2026-12-10 21:29:16',
-                'updated_at' => '2026-12-10 21:35:00',
+                'updated_at' => '2026-12-10 21:35:00'
             ],
             [
                 'id' => 21,
@@ -370,7 +365,7 @@ class OrderSeeder extends Seeder
                 'order_status' => 'COMPLETED',
                 'notes' => null,
                 'created_at' => '2026-12-10 21:50:33',
-                'updated_at' => '2026-12-10 21:52:14',
+                'updated_at' => '2026-12-10 21:52:14'
             ],
             [
                 'id' => 22,
@@ -387,7 +382,7 @@ class OrderSeeder extends Seeder
                 'order_status' => 'COMPLETED',
                 'notes' => null,
                 'created_at' => '2026-12-11 00:46:20',
-                'updated_at' => '2026-12-11 00:48:50',
+                'updated_at' => '2026-12-11 00:48:50'
             ],
             [
                 'id' => 23,
@@ -404,7 +399,7 @@ class OrderSeeder extends Seeder
                 'order_status' => 'CANCELLED',
                 'notes' => null,
                 'created_at' => '2026-12-11 00:55:16',
-                'updated_at' => '2026-12-11 01:01:00',
+                'updated_at' => '2026-12-11 01:01:00'
             ],
             [
                 'id' => 24,
@@ -421,12 +416,12 @@ class OrderSeeder extends Seeder
                 'order_status' => 'COMPLETED',
                 'notes' => null,
                 'created_at' => '2026-12-11 00:57:50',
-                'updated_at' => '2026-12-11 01:00:15',
+                'updated_at' => '2026-12-11 01:00:15'
             ],
             [
                 'id' => 25,
                 'table_id' => 4,
-                'cashier_id' => 1,
+                'cashier_id' => 2,
                 'order_code' => 'PGF-261217-APQPPQ',
                 'tracking_token' => 'sWg7NaPsgZqQPP2UFyKnwKiu9NchevDbJjfxbYtcliWuccMNhocJUGSNa5ufUlVs',
                 'checkout_token' => 'RwiHB6jYU7QnrJ9vJ50JQ7UzbRH8QfQp5eFAzmieFjXKr41DVYYzfJiO3l27SnYY',
@@ -438,12 +433,12 @@ class OrderSeeder extends Seeder
                 'order_status' => 'COMPLETED',
                 'notes' => null,
                 'created_at' => '2026-12-16 17:20:11',
-                'updated_at' => '2026-12-16 17:24:19',
+                'updated_at' => '2026-12-16 17:24:19'
             ],
             [
                 'id' => 26,
                 'table_id' => 4,
-                'cashier_id' => 1,
+                'cashier_id' => 2,
                 'order_code' => 'PGF-261217-TFBPQX',
                 'tracking_token' => 't6BBzE3YeAZiEFlvgItQN00rNwsHJqLTes9wbXiN3BnSQlmrqB1GQ934Bbs8maqu',
                 'checkout_token' => '9UkvPH3K5T5c7gGhrxSMQBF0AKJN6J6BnpkMfHv0i7YOYif9iGmt6JPtKpaqaCmk',
@@ -455,16 +450,15 @@ class OrderSeeder extends Seeder
                 'order_status' => 'COMPLETED',
                 'notes' => null,
                 'created_at' => '2026-12-16 17:44:15',
-                'updated_at' => '2026-12-16 17:45:27',
-            ],
+                'updated_at' => '2026-12-16 17:45:27'
+            ]
         ];
 
-        Schema::disableForeignKeyConstraints();
-        DB::table('orders')->truncate();
-        Schema::enableForeignKeyConstraints();
-
+        // Aman dijalankan ulang: baris dengan primary/unique key yang sudah ada akan dilewati.
         foreach (array_chunk($rows, 100) as $chunk) {
-            DB::table('orders')->insert($chunk);
+            DB::table('orders')->insertOrIgnore($chunk);
         }
+
+        $this->command?->info('orders: ' . count($rows) . ' data diproses.');
     }
 }

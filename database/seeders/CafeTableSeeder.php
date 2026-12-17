@@ -4,12 +4,7 @@ namespace Database\Seeders;
 
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
-use Illuminate\Support\Facades\Schema;
 
-/**
- * Di-generate dari dump database lokal `paragraf` (tabel `cafe_tables`, 5 baris).
- * ID asli dipertahankan supaya relasi foreign key tetap konsisten.
- */
 class CafeTableSeeder extends Seeder
 {
     public function run(): void
@@ -22,7 +17,7 @@ class CafeTableSeeder extends Seeder
                 'status' => 'active',
                 'occupancy_status' => 'NEEDS_CLEANING',
                 'created_at' => '2026-11-18 20:31:50',
-                'updated_at' => '2026-12-10 17:20:56',
+                'updated_at' => '2026-12-10 17:20:56'
             ],
             [
                 'id' => 2,
@@ -31,7 +26,7 @@ class CafeTableSeeder extends Seeder
                 'status' => 'active',
                 'occupancy_status' => 'AVAILABLE',
                 'created_at' => '2026-11-18 20:32:27',
-                'updated_at' => '2026-12-10 17:20:00',
+                'updated_at' => '2026-12-10 17:20:00'
             ],
             [
                 'id' => 4,
@@ -40,7 +35,7 @@ class CafeTableSeeder extends Seeder
                 'status' => 'active',
                 'occupancy_status' => 'OCCUPIED',
                 'created_at' => '2026-11-19 00:00:44',
-                'updated_at' => '2026-12-16 17:44:15',
+                'updated_at' => '2026-12-16 17:44:15'
             ],
             [
                 'id' => 5,
@@ -49,7 +44,7 @@ class CafeTableSeeder extends Seeder
                 'status' => 'active',
                 'occupancy_status' => 'AVAILABLE',
                 'created_at' => '2026-11-26 00:53:42',
-                'updated_at' => '2026-11-26 00:53:42',
+                'updated_at' => '2026-11-26 00:53:42'
             ],
             [
                 'id' => 6,
@@ -58,16 +53,15 @@ class CafeTableSeeder extends Seeder
                 'status' => 'active',
                 'occupancy_status' => 'AVAILABLE',
                 'created_at' => '2026-11-26 00:53:55',
-                'updated_at' => '2026-11-26 00:53:55',
-            ],
+                'updated_at' => '2026-11-26 00:53:55'
+            ]
         ];
 
-        Schema::disableForeignKeyConstraints();
-        DB::table('cafe_tables')->truncate();
-        Schema::enableForeignKeyConstraints();
-
+        // Aman dijalankan ulang: baris dengan primary/unique key yang sudah ada akan dilewati.
         foreach (array_chunk($rows, 100) as $chunk) {
-            DB::table('cafe_tables')->insert($chunk);
+            DB::table('cafe_tables')->insertOrIgnore($chunk);
         }
+
+        $this->command?->info('cafe_tables: ' . count($rows) . ' data diproses.');
     }
 }

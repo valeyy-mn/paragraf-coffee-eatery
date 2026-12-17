@@ -4,12 +4,7 @@ namespace Database\Seeders;
 
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
-use Illuminate\Support\Facades\Schema;
 
-/**
- * Di-generate dari dump database lokal `paragraf` (tabel `categories`, 25 baris).
- * ID asli dipertahankan supaya relasi foreign key tetap konsisten.
- */
 class CategorySeeder extends Seeder
 {
     public function run(): void
@@ -22,7 +17,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-11-18 19:33:28',
-                'updated_at' => '2026-11-18 19:33:28',
+                'updated_at' => '2026-11-18 19:33:28'
             ],
             [
                 'id' => 2,
@@ -31,7 +26,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-11-18 19:33:43',
-                'updated_at' => '2026-11-18 19:34:12',
+                'updated_at' => '2026-11-18 19:34:12'
             ],
             [
                 'id' => 3,
@@ -40,7 +35,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-11-18 19:34:31',
-                'updated_at' => '2026-11-18 19:34:31',
+                'updated_at' => '2026-11-18 19:34:31'
             ],
             [
                 'id' => 4,
@@ -49,7 +44,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-11-18 19:34:47',
-                'updated_at' => '2026-11-18 19:34:47',
+                'updated_at' => '2026-11-18 19:34:47'
             ],
             [
                 'id' => 5,
@@ -58,7 +53,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-11-18 19:35:07',
-                'updated_at' => '2026-12-08 20:56:18',
+                'updated_at' => '2026-12-08 20:56:18'
             ],
             [
                 'id' => 6,
@@ -67,7 +62,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-11-18 19:35:23',
-                'updated_at' => '2026-11-18 19:35:23',
+                'updated_at' => '2026-11-18 19:35:23'
             ],
             [
                 'id' => 7,
@@ -76,7 +71,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-11-18 19:35:40',
-                'updated_at' => '2026-11-18 19:35:40',
+                'updated_at' => '2026-11-18 19:35:40'
             ],
             [
                 'id' => 8,
@@ -85,7 +80,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-11-18 19:35:59',
-                'updated_at' => '2026-11-18 19:35:59',
+                'updated_at' => '2026-11-18 19:35:59'
             ],
             [
                 'id' => 9,
@@ -94,7 +89,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-11-18 19:36:14',
-                'updated_at' => '2026-11-18 19:36:14',
+                'updated_at' => '2026-11-18 19:36:14'
             ],
             [
                 'id' => 10,
@@ -103,7 +98,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-11-26 20:22:00',
-                'updated_at' => '2026-11-26 20:22:00',
+                'updated_at' => '2026-11-26 20:22:00'
             ],
             [
                 'id' => 11,
@@ -112,7 +107,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-12-08 20:10:22',
-                'updated_at' => '2026-12-08 20:10:22',
+                'updated_at' => '2026-12-08 20:10:22'
             ],
             [
                 'id' => 12,
@@ -121,7 +116,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-12-08 21:21:17',
-                'updated_at' => '2026-12-08 21:21:17',
+                'updated_at' => '2026-12-08 21:21:17'
             ],
             [
                 'id' => 13,
@@ -130,7 +125,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-12-08 23:46:29',
-                'updated_at' => '2026-12-08 23:46:29',
+                'updated_at' => '2026-12-08 23:46:29'
             ],
             [
                 'id' => 14,
@@ -139,7 +134,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-12-08 23:46:42',
-                'updated_at' => '2026-12-08 23:46:42',
+                'updated_at' => '2026-12-08 23:46:42'
             ],
             [
                 'id' => 15,
@@ -148,7 +143,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-12-08 23:47:23',
-                'updated_at' => '2026-12-08 23:47:23',
+                'updated_at' => '2026-12-08 23:47:23'
             ],
             [
                 'id' => 16,
@@ -157,7 +152,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-12-08 23:47:34',
-                'updated_at' => '2026-12-08 23:47:34',
+                'updated_at' => '2026-12-08 23:47:34'
             ],
             [
                 'id' => 17,
@@ -166,7 +161,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-12-08 23:48:01',
-                'updated_at' => '2026-12-08 23:48:01',
+                'updated_at' => '2026-12-08 23:48:01'
             ],
             [
                 'id' => 18,
@@ -175,7 +170,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-12-08 23:48:16',
-                'updated_at' => '2026-12-08 23:48:16',
+                'updated_at' => '2026-12-08 23:48:16'
             ],
             [
                 'id' => 19,
@@ -184,7 +179,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-12-08 23:48:30',
-                'updated_at' => '2026-12-08 23:48:30',
+                'updated_at' => '2026-12-08 23:48:30'
             ],
             [
                 'id' => 20,
@@ -193,7 +188,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-12-08 23:48:39',
-                'updated_at' => '2026-12-08 23:48:39',
+                'updated_at' => '2026-12-08 23:48:39'
             ],
             [
                 'id' => 21,
@@ -202,7 +197,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-12-08 23:48:54',
-                'updated_at' => '2026-12-08 23:48:54',
+                'updated_at' => '2026-12-08 23:48:54'
             ],
             [
                 'id' => 22,
@@ -211,7 +206,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-12-08 23:49:10',
-                'updated_at' => '2026-12-08 23:49:10',
+                'updated_at' => '2026-12-08 23:49:10'
             ],
             [
                 'id' => 23,
@@ -220,7 +215,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-12-08 23:49:27',
-                'updated_at' => '2026-12-08 23:49:27',
+                'updated_at' => '2026-12-08 23:49:27'
             ],
             [
                 'id' => 24,
@@ -229,7 +224,7 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-12-08 23:49:36',
-                'updated_at' => '2026-12-08 23:49:36',
+                'updated_at' => '2026-12-08 23:49:36'
             ],
             [
                 'id' => 25,
@@ -238,16 +233,15 @@ class CategorySeeder extends Seeder
                 'description' => null,
                 'is_active' => 1,
                 'created_at' => '2026-12-08 23:49:54',
-                'updated_at' => '2026-12-08 23:49:54',
-            ],
+                'updated_at' => '2026-12-08 23:49:54'
+            ]
         ];
 
-        Schema::disableForeignKeyConstraints();
-        DB::table('categories')->truncate();
-        Schema::enableForeignKeyConstraints();
-
+        // Aman dijalankan ulang: baris dengan primary/unique key yang sudah ada akan dilewati.
         foreach (array_chunk($rows, 100) as $chunk) {
-            DB::table('categories')->insert($chunk);
+            DB::table('categories')->insertOrIgnore($chunk);
         }
+
+        $this->command?->info('categories: ' . count($rows) . ' data diproses.');
     }
 }
